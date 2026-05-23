@@ -304,6 +304,12 @@ function Index() {
                     >
                       Get Directions
                     </a>
+                    <div className="grid grid-cols-2 gap-2 pt-2">
+                      <a href="https://www.swiggy.com/city/mumbai/kill-no-kalorie-thane-west-rest34423" target="_blank" rel="noreferrer" className="text-center border border-paper/10 py-2 text-[10px] uppercase tracking-widest hover:bg-paper/10 transition-colors">Swiggy</a>
+                      <a href="https://www.zomato.com/mumbai/kill-no-kalorie-naupada-thane-west" target="_blank" rel="noreferrer" className="text-center border border-paper/10 py-2 text-[10px] uppercase tracking-widest hover:bg-paper/10 transition-colors">Zomato</a>
+                      <a href="https://www.instagram.com/killnokalorie/?hl=en" target="_blank" rel="noreferrer" className="text-center border border-paper/10 py-2 text-[10px] uppercase tracking-widest hover:bg-paper/10 transition-colors">Instagram</a>
+                      <a href="https://www.district.in/dining/mumbai/kill-no-kalorie-naupada-thane-west" target="_blank" rel="noreferrer" className="text-center border border-paper/10 py-2 text-[10px] uppercase tracking-widest hover:bg-paper/10 transition-colors">District.in</a>
+                    </div>
                   </div>
                 </div>
               </div>
