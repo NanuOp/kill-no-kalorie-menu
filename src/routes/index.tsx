@@ -327,7 +327,7 @@ function Index() {
                     </div>
                     <div>
                       <p className="text-paper/40 uppercase mb-2">Hours</p>
-                      <p>Open · Closes 10:00 PM</p>
+                      <p>11:30 AM – 11:30 PM</p>
                     </div>
                     <div className="flex justify-between">
                       <div>
