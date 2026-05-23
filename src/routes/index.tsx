@@ -421,9 +421,9 @@ function Index() {
               Kill No Kalorie
             </div>
             <div className="flex gap-6 font-mono text-xs uppercase tracking-widest text-paper/60">
-              <a href="https://www.instagram.com" target="_blank" rel="noreferrer" className="hover:text-mango">Instagram</a>
-              <a href="https://www.swiggy.com" target="_blank" rel="noreferrer" className="hover:text-mango">Swiggy</a>
-              <a href="https://www.zomato.com" target="_blank" rel="noreferrer" className="hover:text-mango">Zomato</a>
+              <a href="https://www.instagram.com/killnokalorie/?hl=en" target="_blank" rel="noreferrer" className="hover:text-mango">Instagram</a>
+              <a href="https://www.swiggy.com/city/mumbai/kill-no-kalorie-thane-west-rest34423" target="_blank" rel="noreferrer" className="hover:text-mango">Swiggy</a>
+              <a href="https://www.zomato.com/mumbai/kill-no-kalorie-naupada-thane-west" target="_blank" rel="noreferrer" className="hover:text-mango">Zomato</a>
             </div>
             <p className="font-mono text-[10px] text-paper/40 uppercase tracking-[0.3em]">
               © 2026 · Thane's Original Indulgence Bar
