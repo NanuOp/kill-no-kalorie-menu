@@ -353,6 +353,11 @@ function Index() {
                     >
                       Get Directions
                     </a>
+                    <div className="grid grid-cols-2 gap-2 pt-2">
+                      <a href="https://www.swiggy.com/city/gandhidham/kill-no-kalorie-gopalpuri-rest1025021" target="_blank" rel="noreferrer" className="text-center border border-paper/10 py-2 text-[10px] uppercase tracking-widest hover:bg-paper/10 transition-colors">Swiggy</a>
+                      <a href="https://www.zomato.com/gandhidham/kill-no-kalorie-gandhidham-locality/order" target="_blank" rel="noreferrer" className="text-center border border-paper/10 py-2 text-[10px] uppercase tracking-widest hover:bg-paper/10 transition-colors">Zomato</a>
+                      <a href="https://www.instagram.com/killnokalorie_gandhidham/" target="_blank" rel="noreferrer" className="text-center border border-paper/10 py-2 text-[10px] uppercase tracking-widest hover:bg-paper/10 transition-colors">Instagram</a>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -396,6 +401,12 @@ function Index() {
                     >
                       Get Directions
                     </a>
+                    <div className="grid grid-cols-2 gap-2 pt-2">
+                      <a href="https://www.swiggy.com/city/chennai/kill-no-kalorie-mahalingapuram-main-road-nungambakkam-rest794154" target="_blank" rel="noreferrer" className="text-center border border-paper/10 py-2 text-[10px] uppercase tracking-widest hover:bg-paper/10 transition-colors">Swiggy</a>
+                      <a href="https://www.zomato.com/chennai/kill-no-kalorie-1-nungambakkam" target="_blank" rel="noreferrer" className="text-center border border-paper/10 py-2 text-[10px] uppercase tracking-widest hover:bg-paper/10 transition-colors">Zomato</a>
+                      <a href="https://www.instagram.com/killnokalorie_nungambakkam/" target="_blank" rel="noreferrer" className="text-center border border-paper/10 py-2 text-[10px] uppercase tracking-widest hover:bg-paper/10 transition-colors">Instagram</a>
+                      <a href="https://www.district.in/dining/chennai/kill-no-kalorie-1-nungambakkam" target="_blank" rel="noreferrer" className="text-center border border-paper/10 py-2 text-[10px] uppercase tracking-widest hover:bg-paper/10 transition-colors">District.in</a>
+                    </div>
                   </div>
                 </div>
               </div>
