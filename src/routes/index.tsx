@@ -227,80 +227,171 @@ function Index() {
           </div>
         </section>
 
-        {/* Reviews & Visit */}
+        {/* Reviews */}
         <section id="reviews" className="py-24 px-6">
-          <div className="max-w-6xl mx-auto grid lg:grid-cols-2 gap-24 items-start">
-            <div>
-              <div className="flex items-center gap-3 mb-4">
-                <span className="font-display text-4xl">4.0</span>
-                <div className="flex text-mango text-xl">★★★★☆</div>
-              </div>
-              <h2 className="font-display text-5xl uppercase tracking-tighter mb-10">
-                1,976 People <br />
-                Can't Be Wrong
-              </h2>
-              <div className="space-y-6">
-                {reviews.map((r, i) => (
-                  <div
-                    key={r.author}
-                    className={`bg-paper p-6 border-l-4 shadow-sm ${
-                      r.tone === "berry" ? "border-berry" : "border-mango"
-                    } ${i % 2 === 0 ? "rotate-[0.6deg]" : "-rotate-[0.6deg]"}`}
-                  >
-                    <p className="italic text-lg text-pretty font-medium mb-4">
-                      “{r.quote}”
-                    </p>
-                    <p className="font-mono text-xs uppercase tracking-widest text-ink/60">
-                      — {r.author} · {r.role}
-                    </p>
-                  </div>
-                ))}
-              </div>
+          <div className="max-w-6xl mx-auto">
+            <div className="flex items-center gap-3 mb-4">
+              <span className="font-display text-4xl">4.0</span>
+              <div className="flex text-mango text-xl">★★★★☆</div>
             </div>
-
-            <div id="visit" className="bg-ink text-paper p-10 md:p-12 rounded-3xl relative overflow-hidden sticky top-24">
-              <div className="absolute top-0 right-0 w-40 h-40 bg-berry/30 blur-3xl" />
-              <div className="absolute bottom-0 left-0 w-40 h-40 bg-mango/20 blur-3xl" />
-              <h3 className="font-display text-4xl uppercase mb-8 relative">Find Us</h3>
-              <div className="space-y-8 font-mono text-sm relative">
-                <div>
-                  <p className="text-paper/40 uppercase mb-2">Address</p>
-                  <p className="text-lg font-body not-italic">
-                    Kulkarni CHS, Ghantali Devi Rd,
-                    <br />
-                    Near Sai Baba Mandir, Naupada,
-                    <br />
-                    Thane West, MH 400602
+            <h2 className="font-display text-5xl uppercase tracking-tighter mb-10">
+              1,976 People <br className="hidden md:block" />
+              Can't Be Wrong
+            </h2>
+            <div className="grid md:grid-cols-2 gap-6">
+              {reviews.map((r, i) => (
+                <div
+                  key={r.author}
+                  className={`bg-paper p-6 border-l-4 shadow-sm ${
+                    r.tone === "berry" ? "border-berry" : "border-mango"
+                  } ${i % 2 === 0 ? "rotate-[0.6deg]" : "-rotate-[0.6deg]"}`}
+                >
+                  <p className="italic text-lg text-pretty font-medium mb-4">
+                    “{r.quote}”
+                  </p>
+                  <p className="font-mono text-xs uppercase tracking-widest text-ink/60">
+                    — {r.author} · {r.role}
                   </p>
                 </div>
-                <div className="grid grid-cols-2 gap-6">
-                  <div>
-                    <p className="text-paper/40 uppercase mb-2">Hours</p>
-                    <p>Closes 10:00 PM</p>
-                  </div>
-                  <div>
-                    <p className="text-paper/40 uppercase mb-2">Price</p>
-                    <p>₹200 – ₹400 pp</p>
-                  </div>
-                  <div>
-                    <p className="text-paper/40 uppercase mb-2">Phone</p>
-                    <a href="tel:08082160869" className="hover:text-mango">
-                      080821 60869
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Locations */}
+        <section id="visit" className="py-24 px-6 bg-ink text-paper">
+          <div className="max-w-6xl mx-auto">
+            <h2 className="font-display text-5xl md:text-6xl uppercase tracking-tighter mb-16">
+              Find Us
+            </h2>
+            <div className="grid md:grid-cols-3 gap-8">
+              {/* Thane */}
+              <div className="bg-paper/5 border border-paper/10 p-8 rounded-2xl relative overflow-hidden">
+                <div className="absolute top-0 right-0 w-32 h-32 bg-berry/20 blur-3xl" />
+                <div className="relative">
+                  <h3 className="font-display text-2xl uppercase mb-2">Thane</h3>
+                  <p className="font-mono text-xs text-paper/40 uppercase tracking-widest mb-6">Flagship · 4.0 ★ · 1,976 reviews</p>
+                  <div className="space-y-6 font-mono text-sm">
+                    <div>
+                      <p className="text-paper/40 uppercase mb-2">Address</p>
+                      <p className="text-base font-body not-italic">
+                        Kulkarni CHS, Ghantali Devi Rd,
+                        <br />
+                        Near Sai Baba Mandir, Naupada,
+                        <br />
+                        Thane West, MH 400602
+                      </p>
+                    </div>
+                    <div>
+                      <p className="text-paper/40 uppercase mb-2">Hours</p>
+                      <p>Closes 10:00 PM</p>
+                    </div>
+                    <div className="flex justify-between">
+                      <div>
+                        <p className="text-paper/40 uppercase mb-2">Phone</p>
+                        <a href="tel:08082160869" className="hover:text-mango transition-colors">080821 60869</a>
+                      </div>
+                      <div>
+                        <p className="text-paper/40 uppercase mb-2">Price</p>
+                        <p>₹200 – ₹400</p>
+                      </div>
+                    </div>
+                    <a
+                      href="https://www.google.com/maps/search/?api=1&query=Kill+No+Kalorie+Thane"
+                      target="_blank"
+                      rel="noreferrer"
+                      className="block w-full text-center border border-paper/20 py-3 uppercase tracking-widest text-xs hover:bg-paper hover:text-ink transition-colors"
+                    >
+                      Get Directions
                     </a>
                   </div>
-                  <div>
-                    <p className="text-paper/40 uppercase mb-2">Type</p>
-                    <p>Pure Veg Cafe</p>
+                </div>
+              </div>
+
+              {/* Gandhidham */}
+              <div className="bg-paper/5 border border-paper/10 p-8 rounded-2xl relative overflow-hidden">
+                <div className="absolute top-0 right-0 w-32 h-32 bg-mango/20 blur-3xl" />
+                <div className="relative">
+                  <h3 className="font-display text-2xl uppercase mb-2">Gandhidham</h3>
+                  <p className="font-mono text-xs text-paper/40 uppercase tracking-widest mb-6">Gujarat · 3.7 ★ · 798 reviews</p>
+                  <div className="space-y-6 font-mono text-sm">
+                    <div>
+                      <p className="text-paper/40 uppercase mb-2">Address</p>
+                      <p className="text-base font-body not-italic">
+                        Shop no 154, Ward no 6, Plot no 2,
+                        <br />
+                        Next to HDFC Bank, Ward 7,
+                        <br />
+                        Gandhidham, Gujarat 370205
+                      </p>
+                    </div>
+                    <div>
+                      <p className="text-paper/40 uppercase mb-2">Hours</p>
+                      <p>Open · Closes 10:00 PM</p>
+                    </div>
+                    <div className="flex justify-between">
+                      <div>
+                        <p className="text-paper/40 uppercase mb-2">Phone</p>
+                        <p>—</p>
+                      </div>
+                      <div>
+                        <p className="text-paper/40 uppercase mb-2">Price</p>
+                        <p>₹200 – ₹400</p>
+                      </div>
+                    </div>
+                    <a
+                      href="https://www.google.com/maps/search/?api=1&query=Kill+No+Kalorie+Gandhidham"
+                      target="_blank"
+                      rel="noreferrer"
+                      className="block w-full text-center border border-paper/20 py-3 uppercase tracking-widest text-xs hover:bg-paper hover:text-ink transition-colors"
+                    >
+                      Get Directions
+                    </a>
                   </div>
                 </div>
-                <a
-                  href="https://www.google.com/maps/search/?api=1&query=Kill+No+Kalorie+Thane"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="block w-full text-center border border-paper/20 py-4 uppercase tracking-widest hover:bg-paper hover:text-ink transition-colors"
-                >
-                  Get Directions
-                </a>
+              </div>
+
+              {/* Chennai */}
+              <div className="bg-paper/5 border border-paper/10 p-8 rounded-2xl relative overflow-hidden">
+                <div className="absolute top-0 right-0 w-32 h-32 bg-berry/20 blur-3xl" />
+                <div className="relative">
+                  <h3 className="font-display text-2xl uppercase mb-2">Chennai</h3>
+                  <p className="font-mono text-xs text-paper/40 uppercase tracking-widest mb-6">Nungambakkam · 3.6 ★ · 334 reviews</p>
+                  <div className="space-y-6 font-mono text-sm">
+                    <div>
+                      <p className="text-paper/40 uppercase mb-2">Address</p>
+                      <p className="text-base font-body not-italic">
+                        First Floor, RNJ Enclave, No: 11,
+                        <br />
+                        Mahalingapuram Main Rd,
+                        <br />
+                        Nungambakkam, Chennai, TN 600034
+                      </p>
+                    </div>
+                    <div>
+                      <p className="text-paper/40 uppercase mb-2">Hours</p>
+                      <p>Open · Closes 10:00 PM</p>
+                    </div>
+                    <div className="flex justify-between">
+                      <div>
+                        <p className="text-paper/40 uppercase mb-2">Phone</p>
+                        <p>—</p>
+                      </div>
+                      <div>
+                        <p className="text-paper/40 uppercase mb-2">Price</p>
+                        <p>₹200 – ₹600</p>
+                      </div>
+                    </div>
+                    <a
+                      href="https://www.google.com/maps/search/?api=1&query=Kill+No+Kalorie+Chennai"
+                      target="_blank"
+                      rel="noreferrer"
+                      className="block w-full text-center border border-paper/20 py-3 uppercase tracking-widest text-xs hover:bg-paper hover:text-ink transition-colors"
+                    >
+                      Get Directions
+                    </a>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
