@@ -284,7 +284,7 @@ function Index() {
                     </div>
                     <div>
                       <p className="text-paper/40 uppercase mb-2">Hours</p>
-                      <p>Closes 10:00 PM</p>
+                      <p>12:30 PM – 10:00 PM</p>
                     </div>
                     <div className="flex justify-between">
                       <div>
@@ -304,6 +304,12 @@ function Index() {
                     >
                       Get Directions
                     </a>
+                    <div className="grid grid-cols-2 gap-2 pt-2">
+                      <a href="https://www.swiggy.com/city/mumbai/kill-no-kalorie-thane-west-rest34423" target="_blank" rel="noreferrer" className="text-center border border-paper/10 py-2 text-[10px] uppercase tracking-widest hover:bg-paper/10 transition-colors">Swiggy</a>
+                      <a href="https://www.zomato.com/mumbai/kill-no-kalorie-naupada-thane-west" target="_blank" rel="noreferrer" className="text-center border border-paper/10 py-2 text-[10px] uppercase tracking-widest hover:bg-paper/10 transition-colors">Zomato</a>
+                      <a href="https://www.instagram.com/killnokalorie/?hl=en" target="_blank" rel="noreferrer" className="text-center border border-paper/10 py-2 text-[10px] uppercase tracking-widest hover:bg-paper/10 transition-colors">Instagram</a>
+                      <a href="https://www.district.in/dining/mumbai/kill-no-kalorie-naupada-thane-west" target="_blank" rel="noreferrer" className="text-center border border-paper/10 py-2 text-[10px] uppercase tracking-widest hover:bg-paper/10 transition-colors">District.in</a>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -327,7 +333,7 @@ function Index() {
                     </div>
                     <div>
                       <p className="text-paper/40 uppercase mb-2">Hours</p>
-                      <p>Open · Closes 10:00 PM</p>
+                      <p>11:30 AM – 11:30 PM</p>
                     </div>
                     <div className="flex justify-between">
                       <div>
@@ -347,6 +353,11 @@ function Index() {
                     >
                       Get Directions
                     </a>
+                    <div className="grid grid-cols-2 gap-2 pt-2">
+                      <a href="https://www.swiggy.com/city/gandhidham/kill-no-kalorie-gopalpuri-rest1025021" target="_blank" rel="noreferrer" className="text-center border border-paper/10 py-2 text-[10px] uppercase tracking-widest hover:bg-paper/10 transition-colors">Swiggy</a>
+                      <a href="https://www.zomato.com/gandhidham/kill-no-kalorie-gandhidham-locality/order" target="_blank" rel="noreferrer" className="text-center border border-paper/10 py-2 text-[10px] uppercase tracking-widest hover:bg-paper/10 transition-colors">Zomato</a>
+                      <a href="https://www.instagram.com/killnokalorie_gandhidham/" target="_blank" rel="noreferrer" className="text-center border border-paper/10 py-2 text-[10px] uppercase tracking-widest hover:bg-paper/10 transition-colors">Instagram</a>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -370,7 +381,7 @@ function Index() {
                     </div>
                     <div>
                       <p className="text-paper/40 uppercase mb-2">Hours</p>
-                      <p>Open · Closes 10:00 PM</p>
+                      <p>12:30 PM – 10:30 PM</p>
                     </div>
                     <div className="flex justify-between">
                       <div>
@@ -390,6 +401,12 @@ function Index() {
                     >
                       Get Directions
                     </a>
+                    <div className="grid grid-cols-2 gap-2 pt-2">
+                      <a href="https://www.swiggy.com/city/chennai/kill-no-kalorie-mahalingapuram-main-road-nungambakkam-rest794154" target="_blank" rel="noreferrer" className="text-center border border-paper/10 py-2 text-[10px] uppercase tracking-widest hover:bg-paper/10 transition-colors">Swiggy</a>
+                      <a href="https://www.zomato.com/chennai/kill-no-kalorie-1-nungambakkam" target="_blank" rel="noreferrer" className="text-center border border-paper/10 py-2 text-[10px] uppercase tracking-widest hover:bg-paper/10 transition-colors">Zomato</a>
+                      <a href="https://www.instagram.com/killnokalorie_nungambakkam/" target="_blank" rel="noreferrer" className="text-center border border-paper/10 py-2 text-[10px] uppercase tracking-widest hover:bg-paper/10 transition-colors">Instagram</a>
+                      <a href="https://www.district.in/dining/chennai/kill-no-kalorie-1-nungambakkam" target="_blank" rel="noreferrer" className="text-center border border-paper/10 py-2 text-[10px] uppercase tracking-widest hover:bg-paper/10 transition-colors">District.in</a>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -404,9 +421,9 @@ function Index() {
               Kill No Kalorie
             </div>
             <div className="flex gap-6 font-mono text-xs uppercase tracking-widest text-paper/60">
-              <a href="https://www.instagram.com" target="_blank" rel="noreferrer" className="hover:text-mango">Instagram</a>
-              <a href="https://www.swiggy.com" target="_blank" rel="noreferrer" className="hover:text-mango">Swiggy</a>
-              <a href="https://www.zomato.com" target="_blank" rel="noreferrer" className="hover:text-mango">Zomato</a>
+              <a href="https://www.instagram.com/killnokalorie/?hl=en" target="_blank" rel="noreferrer" className="hover:text-mango">Instagram</a>
+              <a href="https://www.swiggy.com/city/mumbai/kill-no-kalorie-thane-west-rest34423" target="_blank" rel="noreferrer" className="hover:text-mango">Swiggy</a>
+              <a href="https://www.zomato.com/mumbai/kill-no-kalorie-naupada-thane-west" target="_blank" rel="noreferrer" className="hover:text-mango">Zomato</a>
             </div>
             <p className="font-mono text-[10px] text-paper/40 uppercase tracking-[0.3em]">
               © 2026 · Thane's Original Indulgence Bar
