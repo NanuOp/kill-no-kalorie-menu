@@ -1,0 +1,40 @@
+{
+  "name": "knk-scrollytelling",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "frames": "node scripts/generate-frame-manifest.mjs",
+    "convert:webp": "backend/.venv/bin/python scripts/convert-to-webp.py --delete",
+    "predev": "node scripts/generate-frame-manifest.mjs",
+    "dev": "next dev",
+    "prebuild": "node scripts/generate-frame-manifest.mjs",
+    "build": "next build",
+    "build:django": "NEXT_OUTPUT=export next build",
+    "start": "next start",
+    "lint": "next lint",
+    "check:cms": "npx --yes tsx scripts/check-cms.mts",
+    "demo:tunnel": "bash scripts/demo-tunnel.sh start",
+    "demo:tunnel:stop": "bash scripts/demo-tunnel.sh stop",
+    "demo:tunnel:install": "bash scripts/demo-tunnel.sh install",
+    "ngrok:tunnel": "bash scripts/ngrok-tunnel.sh start",
+    "ngrok:tunnel:stop": "bash scripts/ngrok-tunnel.sh stop",
+    "dev:ngrok": "bash scripts/dev-ngrok.sh"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.62.8",
+    "framer-motion": "^11.5.4",
+    "gsap": "^3.15.0",
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.13",
+    "typescript": "^5"
+  }
+}

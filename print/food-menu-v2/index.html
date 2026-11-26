@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KNK Food Menu — Kill No Kalorie</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;600;700&family=Barlow+Condensed:wght@600;700&family=Caveat:wght@600&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="stage">
+    <div class="toolbar">
+      KNK print menu
+      <button type="button" onclick="window.print()">Print / Save PDF</button>
+    </div>
+
+    <section class="sheet cover" aria-label="Cover">
+      <div class="inner-frame"></div>
+      <p class="spine">Kill <span>No</span> Kalorie</p>
+      <div class="cover-kicker">
+        <p>Pure veg cafe · Est. kitchen</p>
+        <h2>Food<br />Menu</h2>
+      </div>
+      <div class="logo-wrap">
+        <img src="../food-menu/assets/knk-logo-badge.jpg" alt="Kill No Kalorie logo" />
+      </div>
+      <p class="tag">A place where we value the most beautiful thing amongst us — food.</p>
+      <p class="cities">Thane · Gandhidham · Nungambakkam</p>
+      <img class="mascot" src="../food-menu/assets/cover-mascot.jpg" alt="" />
+    </section>
+
+    <section class="sheet board" aria-label="Chalkboard menu">
+      <img class="chalk chalk-whisk" src="../food-menu/assets/chalk-whisk-leaf.jpg" alt="" />
+      <img class="chalk chalk-pizza" src="../food-menu/assets/chalk-pizza.jpg" alt="" />
+      <img class="chalk chalk-shake" src="../food-menu/assets/chalk-shake.jpg" alt="" />
+      <img class="chalk chalk-fries" src="../food-menu/assets/chalk-fries-nachos.jpg" alt="" />
+
+      <p class="board-spine">Food Menu</p>
+      <div class="board-brand">
+        <strong>KNK</strong>
+        <span>Kill No Kalorie</span>
+      </div>
+      <p class="quote">Fresh. Pure.<br />Zero Guilt.</p>
+
+      <div class="grid">
+        <!-- LEFT COLUMN -->
+        <div class="col-left">
+          <div class="panel">
+            <h3>Pizza</h3>
+            <div class="item">
+              <div class="row"><span class="name">Margherita Slice</span><span class="dots"></span><span class="price">₹180</span></div>
+              <p class="desc">basil, tomato, mozzarella</p>
+            </div>
+            <div class="item">
+              <div class="row"><span class="name">Paneer Tikka Pizza</span><span class="dots"></span><span class="price">₹220</span></div>
+              <p class="desc">smoky paneer, onion</p>
+            </div>
+            <div class="item">
+              <div class="row"><span class="name">Farmhouse Veg Pizza</span><span class="dots"></span><span class="price">₹210</span></div>
+              <p class="desc">corn, olives, capsicum</p>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3>Fries &amp; Nachos</h3>
+            <div class="item">
+              <div class="row"><span class="name">Peri-Peri Fries</span><span class="marks">spicy</span><span class="dots"></span><span class="price">₹110</span></div>
+              <p class="desc">crisp, smoky</p>
+            </div>
+            <div class="item">
+              <div class="row"><span class="name">Loaded Cheese Nachos</span><span class="marks">J</span><span class="dots"></span><span class="price">₹170</span></div>
+              <p class="desc">salsa, jalapeño, cheese</p>
+            </div>
+            <div class="item">
+              <div class="row"><span class="name">Baked Sweet Potato Fries</span><span class="dots"></span><span class="price">₹130</span></div>
+              <p class="desc">herb dip</p>
+            </div>
+            <div class="item">
+              <div class="row"><span class="name">Corn Cheese Cutlet</span><span class="dots"></span><span class="price">₹110</span></div>
+              <p class="desc">crisp, herb dip</p>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3>Wraps &amp; Toasties</h3>
+            <div class="item">
+              <div class="row"><span class="name">Paneer Tikka Wrap</span><span class="dots"></span><span class="price">₹180</span></div>
+              <p class="desc">mint chutney, onion</p>
+            </div>
+            <div class="item">
+              <div class="row"><span class="name">Hummus Veggie Wrap</span><span class="dots"></span><span class="price">₹170</span></div>
+              <p class="desc">whole wheat, greens</p>
+            </div>
+            <div class="item">
+              <div class="row"><span class="name">Masala Toast</span><span class="dots"></span><span class="price">₹120</span></div>
+              <p class="desc">spiced potato, tomato</p>
+            </div>
+            <div class="item">
+              <div class="row"><span class="name">Grilled Veg Club</span><span class="dots"></span><span class="price">₹160</span></div>
+              <p class="desc">pesto, cheese</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <div class="col-right">
+          <div class="panel">
+            <h3>Bowls</h3>
+            <div class="item">
+              <div class="row"><span class="name">Quinoa Power Bowl</span><span class="dots"></span><span class="price">₹220</span></div>
+              <p class="desc">roasted veg, tahini</p>
+            </div>
+            <div class="item">
+              <div class="row"><span class="name">Sprouts Chaat Salad</span><span class="dots"></span><span class="price">₹140</span></div>
+              <p class="desc">moong, pomegranate</p>
+            </div>
+            <div class="item">
+              <div class="row"><span class="name">Dal Tadka + Millet Roti</span><span class="dots"></span><span class="price">₹210</span></div>
+              <p class="desc">slow-cooked</p>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3>Shakes</h3>
+            <div class="item">
+              <div class="row"><span class="name">Classic Chocolate</span><span class="dots"></span><span class="price">₹160</span></div>
+            </div>
+            <div class="item">
+              <div class="row"><span class="name">Cold Coffee Frappe</span><span class="dots"></span><span class="price">₹150</span></div>
+            </div>
+            <div class="item">
+              <div class="row"><span class="name">Oreo Crumble</span><span class="dots"></span><span class="price">₹170</span></div>
+            </div>
+            <div class="item">
+              <div class="row"><span class="name">Strawberry Cream</span><span class="dots"></span><span class="price">₹160</span></div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3>Coffee &amp; Coolers</h3>
+            <div class="item">
+              <div class="row"><span class="name">Espresso</span><span class="dots"></span><span class="price">₹90</span></div>
+            </div>
+            <div class="item">
+              <div class="row"><span class="name">Cappuccino</span><span class="dots"></span><span class="price">₹130</span></div>
+            </div>
+            <div class="item">
+              <div class="row"><span class="name">Masala Chai</span><span class="dots"></span><span class="price">₹50</span></div>
+            </div>
+            <div class="item">
+              <div class="row"><span class="name">Cold-Pressed Juice</span><span class="dots"></span><span class="price">₹140</span></div>
+            </div>
+            <div class="item">
+              <div class="row"><span class="name">Fresh Lime Soda</span><span class="dots"></span><span class="price">₹80</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="footer">
+        <span>100% Pure Veg · Open Daily 8 AM – 10 PM</span>
+        <span>KNK · Kill No Kalorie · +91 00000 00000 · killnokalorie.com</span>
+      </p>
+    </section>
+  </div>
+</body>
+</html>

@@ -1,0 +1,12 @@
+node_modules/
+.next/
+graphify-out/
+public/sequences/
+public/menu/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.mp4
+*.pdf

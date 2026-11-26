@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>The Window — Food Menu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Permanent+Marker&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #faf6ee;
+      --brand-green: #1c3b28;
+      --item-title: #1a1a18;
+      --desc-text: #484842;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    html, body {
+      width: 210mm;
+      height: 297mm;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      background: var(--bg);
+      font-family: 'Barlow', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .sheet {
+      width: 210mm;
+      height: 297mm;
+      position: relative;
+      background: var(--bg);
+      background-image:
+        radial-gradient(ellipse at 25% 20%, rgba(255,255,255,0.7), transparent 60%),
+        url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3'/></filter><rect width='100%' height='100%' filter='url(%23n)' opacity='0.05'/></svg>");
+      overflow: hidden;
+    }
+
+    /* Left Spine: THE WINDOW (1:1 replica of photo) */
+    .spine {
+      position: absolute;
+      left: 14mm;
+      top: 18mm;
+      bottom: 20mm;
+      writing-mode: vertical-rl;
+      transform: rotate(180deg);
+      font-family: 'Anton', sans-serif;
+      color: var(--brand-green);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .spine-window {
+      font-size: 96px;
+      line-height: 0.85;
+      letter-spacing: 0.03em;
+      display: inline-block;
+    }
+
+    .spine-the {
+      font-size: 38px;
+      letter-spacing: 0.12em;
+      margin-top: 5mm;
+      display: inline-block;
+    }
+
+    /* Top Right Header: FOOD MENU */
+    .header-top {
+      position: absolute;
+      top: 20mm;
+      right: 22mm;
+      text-align: right;
+    }
+
+    .header-top h1 {
+      font-family: 'Anton', sans-serif;
+      font-size: 42px;
+      line-height: 0.92;
+      letter-spacing: 0.04em;
+      color: var(--brand-green);
+      text-transform: uppercase;
+    }
+
+    /* Two-column menu grid */
+    .menu-container {
+      position: absolute;
+      left: 56mm;
+      right: 22mm;
+      top: 42mm;
+      bottom: 22mm;
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      column-gap: 12mm;
+    }
+
+    .section-title {
+      font-family: 'Permanent Marker', 'Anton', cursive, sans-serif;
+      font-size: 26px;
+      letter-spacing: 0.06em;
+      color: var(--brand-green);
+      text-transform: uppercase;
+      margin-bottom: 7mm;
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .section-subtitle {
+      font-family: 'Caveat', cursive;
+      font-size: 15px;
+      color: var(--desc-text);
+      text-transform: none;
+      letter-spacing: normal;
+      font-weight: 500;
+      opacity: 0.9;
+    }
+
+    .items-list {
+      display: flex;
+      flex-direction: column;
+      gap: 7mm;
+    }
+
+    .menu-item {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .item-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+
+    .item-name {
+      font-weight: 700;
+      font-size: 14.5px;
+      letter-spacing: 0.03em;
+      color: var(--item-title);
+      text-transform: uppercase;
+    }
+
+    .item-price {
+      font-family: 'Barlow', sans-serif;
+      font-weight: 700;
+      font-size: 14.5px;
+      color: var(--item-title);
+      white-space: nowrap;
+      margin-left: 8px;
+    }
+
+    .item-desc {
+      font-size: 11px;
+      line-height: 1.35;
+      color: var(--desc-text);
+      padding-right: 4mm;
+    }
+
+    /* Barista Mascot */
+    .mascot-box {
+      position: absolute;
+      right: 24mm;
+      bottom: 22mm;
+      width: 38mm;
+      height: 38mm;
+    }
+
+    .mascot-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    @media print {
+      body, .sheet {
+        margin: 0;
+        box-shadow: none;
+      }
+      * {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="sheet">
+    <!-- Left Spine: THE WINDOW -->
+    <div class="spine">
+      <span class="spine-window">WINDOW</span>
+      <span class="spine-the">THE</span>
+    </div>
+
+    <!-- Header: FOOD MENU -->
+    <div class="header-top">
+      <h1>FOOD<br>MENU</h1>
+    </div>
+
+    <!-- Menu Grid -->
+    <div class="menu-container">
+      <!-- Left Column: TOASTIES -->
+      <div class="col">
+        <h2 class="section-title">TOASTIES</h2>
+        
+        <div class="items-list">
+          <div class="menu-item">
+            <div class="item-row">
+              <span class="item-name">CHIPOTLE CHICKEN</span>
+              <span class="item-price">$15.00</span>
+            </div>
+            <p class="item-desc">Chipotle mayo, chicken, roasted capsicums, jalapeno, american cheddar</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-row">
+              <span class="item-name">BIRRIA</span>
+              <span class="item-price">$16.00</span>
+            </div>
+            <p class="item-desc">6-hour pulled beef, roasted capsicums, jalapeno, hot sauce. Birria dipping sauce</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-row">
+              <span class="item-name">CHICKEN RANCH &amp; BACON</span>
+              <span class="item-price">$15.00</span>
+            </div>
+            <p class="item-desc">Herb chicken, ranch dressing, bacon jam, cheddar &amp; parmesan</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-row">
+              <span class="item-name">MEDITERRANEAN BREAKY</span>
+              <span class="item-price">$14.00</span>
+            </div>
+            <p class="item-desc">Grilled halloumi, sun dried tomato, rocket, pesto, fetta &amp; parmesan</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-row">
+              <span class="item-name">HAM &amp; CHEESE</span>
+              <span class="item-price">$12.00</span>
+            </div>
+            <p class="item-desc">Smoked leg ham, zucchini pickles, mozzarella</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-row">
+              <span class="item-name">KIDS HAM &amp; CHEESE</span>
+              <span class="item-price">$8.00</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: SANGAS -->
+      <div class="col">
+        <h2 class="section-title">
+          SANGAS
+          <span class="section-subtitle">Available from 10am-2pm</span>
+        </h2>
+
+        <div class="items-list">
+          <div class="menu-item">
+            <div class="item-row">
+              <span class="item-name">CEASER SECRET</span>
+              <span class="item-price">$15.00</span>
+            </div>
+            <p class="item-desc">Herb chicken, ranch dressing, bacon jam, oak lettuce, cheddar, shaved parmesan</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-row">
+              <span class="item-name">GODFATHER</span>
+              <span class="item-price">$16.00</span>
+            </div>
+            <p class="item-desc">12 hour braised brisket, caramelised onion, capsicum, jalapenos, rocket, garlic aioli &amp; parmesan</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-row">
+              <span class="item-name">REUBEN</span>
+              <span class="item-price">$16.00</span>
+            </div>
+            <p class="item-desc">Pastrami zucchini pickles, sauerkraut, mustard, oak lettuce, cheddar &amp; parmesan</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Barista Mascot with coffee cup -->
+    <div class="mascot-box">
+      <img src="assets/barista_clean.png" alt="" />
+    </div>
+  </div>
+
+</body>
+</html>

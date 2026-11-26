@@ -1,0 +1,26 @@
+# Dependencies & build outputs
+node_modules/
+.next/
+out/
+dist/
+*.tsbuildinfo
+
+# Python / Django backend
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Environment & secrets
+.env
+.env.local
+.env.docker
+.env.*.local
+!.env.example
+
+# Tunnels, temp, and OS files
+.demo-tunnel/
+.ngrok-tunnel/
+tmp/
+.DS_Store
+*.deb

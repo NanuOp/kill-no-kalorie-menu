@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Kill No Kalorie — Window Style Food Menu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Permanent+Marker&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #faf6ee;
+      --brand-green: #1c3b28;
+      --item-title: #1a1a18;
+      --desc-text: #484842;
+      --accent-ochre: #b37d34;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    html, body {
+      width: 210mm;
+      height: 297mm;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      background: var(--bg);
+      font-family: 'Barlow', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .sheet {
+      width: 210mm;
+      height: 297mm;
+      position: relative;
+      background: var(--bg);
+      background-image:
+        radial-gradient(ellipse at 25% 20%, rgba(255,255,255,0.7), transparent 60%),
+        url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3'/></filter><rect width='100%' height='100%' filter='url(%23n)' opacity='0.05'/></svg>");
+      overflow: hidden;
+    }
+
+    /* Left Spine: KILL NO KALORIE */
+    .spine {
+      position: absolute;
+      left: 12mm;
+      top: 18mm;
+      bottom: 20mm;
+      writing-mode: vertical-rl;
+      transform: rotate(180deg);
+      font-family: 'Anton', sans-serif;
+      color: var(--brand-green);
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
+
+    .spine-main {
+      font-size: 78px;
+      line-height: 0.85;
+      letter-spacing: 0.02em;
+      display: inline-block;
+    }
+
+    .spine-the {
+      font-size: 32px;
+      letter-spacing: 0.12em;
+      margin-top: 4mm;
+      display: inline-block;
+      opacity: 0.85;
+    }
+
+    /* Top Right Header: FOOD MENU */
+    .header-top {
+      position: absolute;
+      top: 18mm;
+      right: 18mm;
+      text-align: right;
+    }
+
+    .header-top h1 {
+      font-family: 'Anton', sans-serif;
+      font-size: 38px;
+      line-height: 0.92;
+      letter-spacing: 0.04em;
+      color: var(--brand-green);
+      text-transform: uppercase;
+    }
+
+    .header-top p {
+      font-family: 'Caveat', cursive;
+      font-size: 16px;
+      color: var(--accent-ochre);
+      margin-top: 2px;
+    }
+
+    /* Background Ink Sketches */
+    .sketch-bg {
+      position: absolute;
+      pointer-events: none;
+      opacity: 0.12;
+    }
+
+    .sketch-whisk { width: 30mm; top: 12mm; left: 48mm; }
+    .sketch-pizza { width: 34mm; top: 110mm; right: 12mm; }
+    .sketch-fries { width: 36mm; bottom: 35mm; left: 48mm; }
+
+    /* Two-column menu grid */
+    .menu-container {
+      position: absolute;
+      left: 48mm;
+      right: 18mm;
+      top: 32mm;
+      bottom: 22mm;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      column-gap: 9mm;
+    }
+
+    .menu-section {
+      margin-bottom: 4mm;
+    }
+
+    .section-title {
+      font-family: 'Permanent Marker', 'Anton', cursive, sans-serif;
+      font-size: 17px;
+      letter-spacing: 0.05em;
+      color: var(--brand-green);
+      text-transform: uppercase;
+      margin-bottom: 2.2mm;
+      border-bottom: 1.5px solid rgba(28, 59, 40, 0.2);
+      padding-bottom: 1px;
+    }
+
+    .items-list {
+      display: flex;
+      flex-direction: column;
+      gap: 2.5mm;
+    }
+
+    .menu-item {
+      display: flex;
+      flex-direction: column;
+      gap: 0.8px;
+    }
+
+    .item-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+    }
+
+    .item-name {
+      font-weight: 700;
+      font-size: 11.5px;
+      letter-spacing: 0.02em;
+      color: var(--item-title);
+      text-transform: uppercase;
+    }
+
+    .item-tag {
+      font-size: 9px;
+      color: var(--accent-ochre);
+      font-weight: 600;
+      margin-left: 3px;
+      text-transform: none;
+    }
+
+    .item-dots {
+      flex: 1;
+      border-bottom: 1px dotted rgba(26, 26, 24, 0.25);
+      margin: 0 4px;
+      transform: translateY(-2px);
+    }
+
+    .item-price {
+      font-family: 'Barlow', sans-serif;
+      font-weight: 700;
+      font-size: 11.5px;
+      color: var(--item-title);
+      white-space: nowrap;
+    }
+
+    .item-desc {
+      font-size: 9.5px;
+      line-height: 1.25;
+      color: var(--desc-text);
+    }
+
+    /* Footer */
+    .menu-footer {
+      position: absolute;
+      left: 48mm;
+      right: 56mm;
+      bottom: 10mm;
+      display: flex;
+      justify-content: space-between;
+      font-size: 8.5px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--desc-text);
+      border-top: 1px solid rgba(28, 59, 40, 0.15);
+      padding-top: 2mm;
+    }
+
+    .pure-veg-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      font-weight: 600;
+      color: #1b7a3a;
+    }
+
+    .veg-dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border: 1.5px solid #1b7a3a;
+      border-radius: 2px;
+      padding: 1px;
+      position: relative;
+    }
+
+    .veg-dot::after {
+      content: "";
+      position: absolute;
+      inset: 1px;
+      background: #1b7a3a;
+      border-radius: 50%;
+    }
+
+    /* Barista Mascot */
+    .mascot-box {
+      position: absolute;
+      right: 16mm;
+      bottom: 10mm;
+      width: 34mm;
+      height: 34mm;
+    }
+
+    .mascot-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    @media print {
+      body, .sheet {
+        margin: 0;
+        box-shadow: none;
+      }
+      * {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="sheet">
+    <!-- Ink sketches in background -->
+    <img src="assets/chalk-whisk-leaf_ink.png" class="sketch-bg sketch-whisk" alt="" />
+    <img src="assets/chalk-pizza_ink.png" class="sketch-bg sketch-pizza" alt="" />
+    <img src="assets/chalk-fries-nachos_ink.png" class="sketch-bg sketch-fries" alt="" />
+
+    <!-- Left Spine: KILL NO KALORIE -->
+    <div class="spine">
+      <span class="spine-main">KILL NO KALORIE</span>
+      <span class="spine-the">THE</span>
+    </div>
+
+    <!-- Header: FOOD MENU -->
+    <div class="header-top">
+      <h1>FOOD<br>MENU</h1>
+      <p>Fresh. Pure. Zero Guilt.</p>
+    </div>
+
+    <!-- Menu Grid -->
+    <div class="menu-container">
+      <!-- Left Column -->
+      <div class="col">
+        <!-- PIZZA -->
+        <div class="menu-section">
+          <h2 class="section-title">PIZZA</h2>
+          <div class="items-list">
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Margherita Slice</span>
+                <span class="item-dots"></span>
+                <span class="item-price">₹180</span>
+              </div>
+              <p class="item-desc">basil, tomato, mozzarella</p>
+            </div>
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Paneer Tikka Pizza</span>
+                <span class="item-dots"></span>
+                <span class="item-price">₹220</span>
+              </div>
+              <p class="item-desc">smoky paneer, onion</p>
+            </div>
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Farmhouse Veg Pizza</span>
+                <span class="item-dots"></span>
+                <span class="item-price">₹210</span>
+              </div>
+              <p class="item-desc">corn, olives, capsicum</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FRIES & NACHOS -->
+        <div class="menu-section">
+          <h2 class="section-title">FRIES &amp; NACHOS</h2>
+          <div class="items-list">
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Peri-Peri Fries <span class="item-tag">spicy</span></span>
+                <span class="item-dots"></span>
+                <span class="item-price">₹110</span>
+              </div>
+              <p class="item-desc">crisp, smoky</p>
+            </div>
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Loaded Cheese Nachos <span class="item-tag">Jain</span></span>
+                <span class="item-dots"></span>
+                <span class="item-price">₹170</span>
+              </div>
+              <p class="item-desc">salsa, jalapeño, cheese</p>
+            </div>
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Baked Sweet Potato Fries</span>
+                <span class="item-dots"></span>
+                <span class="item-price">₹130</span>
+              </div>
+              <p class="item-desc">herb dip</p>
+            </div>
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Corn Cheese Cutlet</span>
+                <span class="item-dots"></span>
+                <span class="item-price">₹110</span>
+              </div>
+              <p class="item-desc">crisp, herb dip</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- WRAPS & TOASTIES -->
+        <div class="menu-section">
+          <h2 class="section-title">WRAPS &amp; TOASTIES</h2>
+          <div class="items-list">
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Paneer Tikka Wrap</span>
+                <span class="item-dots"></span>
+                <span class="item-price">₹180</span>
+              </div>
+              <p class="item-desc">mint chutney, onion</p>
+            </div>
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Hummus Veggie Wrap</span>
+                <span class="item-dots"></span>
+                <span class="item-price">₹170</span>
+              </div>
+              <p class="item-desc">whole wheat, greens</p>
+            </div>
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Masala Toast</span>
+                <span class="item-dots"></span>
+                <span class="item-price">₹120</span>
+              </div>
+              <p class="item-desc">spiced potato, tomato</p>
+            </div>
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Grilled Veg Club</span>
+                <span class="item-dots"></span>
+                <span class="item-price">₹160</span>
+              </div>
+              <p class="item-desc">pesto, cheese</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column -->
+      <div class="col">
+        <!-- BOWLS -->
+        <div class="menu-section">
+          <h2 class="section-title">BOWLS</h2>
+          <div class="items-list">
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Quinoa Power Bowl</span>
+                <span class="item-dots"></span>
+                <span class="item-price">₹220</span>
+              </div>
+              <p class="item-desc">roasted veg, tahini</p>
+            </div>
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Sprouts Chaat Salad</span>
+                <span class="item-dots"></span>
+                <span class="item-price">₹140</span>
+              </div>
+              <p class="item-desc">moong, pomegranate</p>
+            </div>
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Dal Tadka + Millet Roti</span>
+                <span class="item-dots"></span>
+                <span class="item-price">₹210</span>
+              </div>
+              <p class="item-desc">slow-cooked</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- SHAKES -->
+        <div class="menu-section">
+          <h2 class="section-title">SHAKES</h2>
+          <div class="items-list">
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Classic Chocolate</span>
+                <span class="item-dots"></span>
+                <span class="item-price">₹160</span>
+              </div>
+            </div>
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Cold Coffee Frappe</span>
+                <span class="item-dots"></span>
+                <span class="item-price">₹150</span>
+              </div>
+            </div>
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Oreo Crumble</span>
+                <span class="item-dots"></span>
+                <span class="item-price">₹170</span>
+              </div>
+            </div>
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Strawberry Cream</span>
+                <span class="item-dots"></span>
+                <span class="item-price">₹160</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- COFFEE & COOLERS -->
+        <div class="menu-section">
+          <h2 class="section-title">COFFEE &amp; COOLERS</h2>
+          <div class="items-list">
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Espresso</span>
+                <span class="item-dots"></span>
+                <span class="item-price">₹90</span>
+              </div>
+            </div>
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Cappuccino</span>
+                <span class="item-dots"></span>
+                <span class="item-price">₹130</span>
+              </div>
+            </div>
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Masala Chai</span>
+                <span class="item-dots"></span>
+                <span class="item-price">₹50</span>
+              </div>
+            </div>
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Cold-Pressed Juice</span>
+                <span class="item-dots"></span>
+                <span class="item-price">₹140</span>
+              </div>
+            </div>
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Fresh Lime Soda</span>
+                <span class="item-dots"></span>
+                <span class="item-price">₹80</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="menu-footer">
+      <span class="pure-veg-badge"><span class="veg-dot"></span> 100% Pure Veg</span>
+      <span>Open Daily · 8 AM – 10 PM</span>
+      <span>Thane · Gandhidham · Nungambakkam</span>
+    </div>
+
+    <!-- Barista Mascot with coffee cup -->
+    <div class="mascot-box">
+      <img src="assets/barista_clean.png" alt="" />
+    </div>
+  </div>
+
+</body>
+</html>

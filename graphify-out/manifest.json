@@ -1,0 +1,207 @@
+{
+  "/home/shivprasad/KillnoKalorie/app/[city]/loading.tsx": {
+    "mtime": 1782156406.8493257,
+    "ast_hash": "02fc42bdba5c6b2552612d1c31d77494",
+    "semantic_hash": "02fc42bdba5c6b2552612d1c31d77494"
+  },
+  "/home/shivprasad/KillnoKalorie/app/[city]/page.tsx": {
+    "mtime": 1782156406.8493257,
+    "ast_hash": "45a14481ade0e4ef22b9e47da57554f8",
+    "semantic_hash": "45a14481ade0e4ef22b9e47da57554f8"
+  },
+  "/home/shivprasad/KillnoKalorie/app/layout.tsx": {
+    "mtime": 1782156406.8703258,
+    "ast_hash": "4744906a03580b75e91add64d0dfb955",
+    "semantic_hash": "4744906a03580b75e91add64d0dfb955"
+  },
+  "/home/shivprasad/KillnoKalorie/app/loading.tsx": {
+    "mtime": 1782156406.8313258,
+    "ast_hash": "776a7d70e6f3e157e543277546d19aa0",
+    "semantic_hash": "776a7d70e6f3e157e543277546d19aa0"
+  },
+  "/home/shivprasad/KillnoKalorie/app/page.tsx": {
+    "mtime": 1782156406.8493257,
+    "ast_hash": "da827a2e064f71436e8103dcb98a9cc7",
+    "semantic_hash": "da827a2e064f71436e8103dcb98a9cc7"
+  },
+  "/home/shivprasad/KillnoKalorie/app/robots.ts": {
+    "mtime": 1782156406.8703258,
+    "ast_hash": "d8847c264da194b44beb29e4f7af3c30",
+    "semantic_hash": "d8847c264da194b44beb29e4f7af3c30"
+  },
+  "/home/shivprasad/KillnoKalorie/app/sitemap.ts": {
+    "mtime": 1782156406.8243258,
+    "ast_hash": "41750b0ce8d220f6f933a2188c5626c9",
+    "semantic_hash": "41750b0ce8d220f6f933a2188c5626c9"
+  },
+  "/home/shivprasad/KillnoKalorie/components/AnimatedCounter.tsx": {
+    "mtime": 1782156406.8693256,
+    "ast_hash": "3d1de638942bf9ad04811ecc7c96b51c",
+    "semantic_hash": "3d1de638942bf9ad04811ecc7c96b51c"
+  },
+  "/home/shivprasad/KillnoKalorie/components/CityHero.tsx": {
+    "mtime": 1782156406.8493257,
+    "ast_hash": "2579ea77182c7a687771cf94490e009f",
+    "semantic_hash": "2579ea77182c7a687771cf94490e009f"
+  },
+  "/home/shivprasad/KillnoKalorie/components/CityReviews.tsx": {
+    "mtime": 1782156406.8703258,
+    "ast_hash": "bed5fc89779c2a7552d0c459122d79e6",
+    "semantic_hash": "bed5fc89779c2a7552d0c459122d79e6"
+  },
+  "/home/shivprasad/KillnoKalorie/components/Footer.tsx": {
+    "mtime": 1782156406.8493257,
+    "ast_hash": "2b926a9795e6780814f9d46954fdfa97",
+    "semantic_hash": "2b926a9795e6780814f9d46954fdfa97"
+  },
+  "/home/shivprasad/KillnoKalorie/components/HomeSections.tsx": {
+    "mtime": 1782156406.8463256,
+    "ast_hash": "db450b6e741973aba2f2d758dc44e04a",
+    "semantic_hash": "db450b6e741973aba2f2d758dc44e04a"
+  },
+  "/home/shivprasad/KillnoKalorie/components/MenuList.tsx": {
+    "mtime": 1782156406.8703258,
+    "ast_hash": "b26b1fe1c0ef139ace4fb2ae5e2e289f",
+    "semantic_hash": "b26b1fe1c0ef139ace4fb2ae5e2e289f"
+  },
+  "/home/shivprasad/KillnoKalorie/components/Nav.tsx": {
+    "mtime": 1782156406.8813257,
+    "ast_hash": "8b3f25cdf01aab7e7e26c834cdea9a0b",
+    "semantic_hash": "8b3f25cdf01aab7e7e26c834cdea9a0b"
+  },
+  "/home/shivprasad/KillnoKalorie/components/PizzaScroll.tsx": {
+    "mtime": 1782156406.8693256,
+    "ast_hash": "b6cacb616816abd308e39df47e4e78e3",
+    "semantic_hash": "b6cacb616816abd308e39df47e4e78e3"
+  },
+  "/home/shivprasad/KillnoKalorie/components/QuestCityTracker.tsx": {
+    "mtime": 1782156406.8493257,
+    "ast_hash": "68c0a5542bd9b13fc9a24c7df3bc5bb7",
+    "semantic_hash": "68c0a5542bd9b13fc9a24c7df3bc5bb7"
+  },
+  "/home/shivprasad/KillnoKalorie/components/QuestProvider.tsx": {
+    "mtime": 1782156406.8493257,
+    "ast_hash": "2f70903f1b02b5a9372d9a1a8564abd1",
+    "semantic_hash": "2f70903f1b02b5a9372d9a1a8564abd1"
+  },
+  "/home/shivprasad/KillnoKalorie/components/Reveal.tsx": {
+    "mtime": 1782156406.8813257,
+    "ast_hash": "65cb5bc1302d84a44fffefa92f37ed0d",
+    "semantic_hash": "65cb5bc1302d84a44fffefa92f37ed0d"
+  },
+  "/home/shivprasad/KillnoKalorie/components/ScrollProgress.tsx": {
+    "mtime": 1782156406.8693256,
+    "ast_hash": "fadc0ee1204d5f7733f88828f16dd795",
+    "semantic_hash": "fadc0ee1204d5f7733f88828f16dd795"
+  },
+  "/home/shivprasad/KillnoKalorie/components/ScrollSequence.tsx": {
+    "mtime": 1782156406.8813257,
+    "ast_hash": "814f37e0d648ed144afed62511f0b21c",
+    "semantic_hash": "814f37e0d648ed144afed62511f0b21c"
+  },
+  "/home/shivprasad/KillnoKalorie/components/Skeleton.tsx": {
+    "mtime": 1782156406.8493257,
+    "ast_hash": "100447952de83c288c284b4983a6e1fd",
+    "semantic_hash": "100447952de83c288c284b4983a6e1fd"
+  },
+  "/home/shivprasad/KillnoKalorie/components/TiltCard.tsx": {
+    "mtime": 1782156406.8493257,
+    "ast_hash": "20d12c4bfc0bd2df8fa3819fe57f4ab4",
+    "semantic_hash": "20d12c4bfc0bd2df8fa3819fe57f4ab4"
+  },
+  "/home/shivprasad/KillnoKalorie/data/cities.ts": {
+    "mtime": 1782156406.8243258,
+    "ast_hash": "e6f2554609179e61fa6c1cc7c8abc19d",
+    "semantic_hash": "e6f2554609179e61fa6c1cc7c8abc19d"
+  },
+  "/home/shivprasad/KillnoKalorie/data/menus/chennai.ts": {
+    "mtime": 1782156406.8703258,
+    "ast_hash": "e83b5327a75c0e8058f6e0e26cc542ac",
+    "semantic_hash": "e83b5327a75c0e8058f6e0e26cc542ac"
+  },
+  "/home/shivprasad/KillnoKalorie/data/menus/gandhidham.ts": {
+    "mtime": 1782156406.8493257,
+    "ast_hash": "eaaf58f1aa4c2918e9a7f4d9cecdee53",
+    "semantic_hash": "eaaf58f1aa4c2918e9a7f4d9cecdee53"
+  },
+  "/home/shivprasad/KillnoKalorie/data/menus/index.ts": {
+    "mtime": 1782156406.8703258,
+    "ast_hash": "e5f32d66028fe6e719c120029a53e6c3",
+    "semantic_hash": "e5f32d66028fe6e719c120029a53e6c3"
+  },
+  "/home/shivprasad/KillnoKalorie/data/menus/thane.ts": {
+    "mtime": 1782156406.8463256,
+    "ast_hash": "7017d8d6963c10799e9d3a88af2daba2",
+    "semantic_hash": "7017d8d6963c10799e9d3a88af2daba2"
+  },
+  "/home/shivprasad/KillnoKalorie/lib/menuTypes.ts": {
+    "mtime": 1782156406.8493257,
+    "ast_hash": "7e6d3347124fce39740d86ad412e1dd6",
+    "semantic_hash": "7e6d3347124fce39740d86ad412e1dd6"
+  },
+  "/home/shivprasad/KillnoKalorie/lib/quest.ts": {
+    "mtime": 1782156406.8703258,
+    "ast_hash": "3d7d9063a3b532276c0b1dbdec29633a",
+    "semantic_hash": "3d7d9063a3b532276c0b1dbdec29633a"
+  },
+  "/home/shivprasad/KillnoKalorie/next.config.mjs": {
+    "mtime": 1782156406.8493257,
+    "ast_hash": "9430769833db8646880c5198dc80c450",
+    "semantic_hash": "9430769833db8646880c5198dc80c450"
+  },
+  "/home/shivprasad/KillnoKalorie/package.json": {
+    "mtime": 1782156406.8243258,
+    "ast_hash": "d0a458a0c7a9539695da16bf9df6ef15",
+    "semantic_hash": "d0a458a0c7a9539695da16bf9df6ef15"
+  },
+  "/home/shivprasad/KillnoKalorie/postcss.config.mjs": {
+    "mtime": 1782156406.8493257,
+    "ast_hash": "e5f291ae7dc8b9e462f4bc232849464c",
+    "semantic_hash": "e5f291ae7dc8b9e462f4bc232849464c"
+  },
+  "/home/shivprasad/KillnoKalorie/scripts/generate-frame-manifest.mjs": {
+    "mtime": 1782156406.8813257,
+    "ast_hash": "84129a52311a8d4ec509f0d8d5c6b1c9",
+    "semantic_hash": "84129a52311a8d4ec509f0d8d5c6b1c9"
+  },
+  "/home/shivprasad/KillnoKalorie/tailwind.config.ts": {
+    "mtime": 1782156406.8703258,
+    "ast_hash": "f0bec642d0f950abe00709fbc4db6c14",
+    "semantic_hash": "f0bec642d0f950abe00709fbc4db6c14"
+  },
+  "/home/shivprasad/KillnoKalorie/tsconfig.json": {
+    "mtime": 1782156406.8493257,
+    "ast_hash": "fb3479c72198cb7294e17631c80a47ce",
+    "semantic_hash": "fb3479c72198cb7294e17631c80a47ce"
+  },
+  "/home/shivprasad/KillnoKalorie/Main menu_KNK_aug2025.md": {
+    "mtime": 1782134571.183649,
+    "ast_hash": "4d03cd85ddeb6a29faeffa2fcca9395d",
+    "semantic_hash": "4d03cd85ddeb6a29faeffa2fcca9395d"
+  },
+  "/home/shivprasad/KillnoKalorie/README.md": {
+    "mtime": 1782156406.8813257,
+    "ast_hash": "a437680bd56c2116f286ac4516894576",
+    "semantic_hash": "a437680bd56c2116f286ac4516894576"
+  },
+  "/home/shivprasad/KillnoKalorie/context_KNK_website.md": {
+    "mtime": 1782134096.2976582,
+    "ast_hash": "96ba1809eee722f957a33c62fcfef60e",
+    "semantic_hash": "96ba1809eee722f957a33c62fcfef60e"
+  },
+  "/home/shivprasad/KillnoKalorie/docs/BUILD_LOG.md": {
+    "mtime": 1782156406.8313258,
+    "ast_hash": "c33f639e7bc6e20927543eca0d09c1a3",
+    "semantic_hash": "c33f639e7bc6e20927543eca0d09c1a3"
+  },
+  "/home/shivprasad/KillnoKalorie/menu KNK_Thane_2024_1.md": {
+    "mtime": 1782134571.2043962,
+    "ast_hash": "b87760807d36e27498dff71a7e8b0956",
+    "semantic_hash": "b87760807d36e27498dff71a7e8b0956"
+  },
+  "/home/shivprasad/KillnoKalorie/menu KNK_ganhdidham.md": {
+    "mtime": 1782134571.1968281,
+    "ast_hash": "d337aaea7ab94c517fbb9636d0302653",
+    "semantic_hash": "d337aaea7ab94c517fbb9636d0302653"
+  }
+}

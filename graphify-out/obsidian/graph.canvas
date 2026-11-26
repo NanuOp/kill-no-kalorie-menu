@@ -1,0 +1,3300 @@
+{
+  "nodes": [
+    {
+      "id": "g0",
+      "type": "group",
+      "label": "Community 0",
+      "x": 0,
+      "y": 0,
+      "width": 1320,
+      "height": 1120,
+      "color": "1"
+    },
+    {
+      "id": "n_components_animatedcounter_animatedcounter",
+      "type": "file",
+      "file": "AnimatedCounter().md",
+      "x": 20,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_animatedcounter",
+      "type": "file",
+      "file": "AnimatedCounter.tsx.md",
+      "x": 220,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_lib_menutypes_city",
+      "type": "file",
+      "file": "City.md",
+      "x": 420,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_cityhero_citycontact",
+      "type": "file",
+      "file": "CityContact().md",
+      "x": 20,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_cityhero_cityhero",
+      "type": "file",
+      "file": "CityHero().md",
+      "x": 220,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_cityhero",
+      "type": "file",
+      "file": "CityHero.tsx.md",
+      "x": 420,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_city_page_citypage",
+      "type": "file",
+      "file": "CityPage().md",
+      "x": 20,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_cityreviews_cityreviews",
+      "type": "file",
+      "file": "CityReviews().md",
+      "x": 220,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_cityreviews",
+      "type": "file",
+      "file": "CityReviews.tsx.md",
+      "x": 420,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_footer_footer",
+      "type": "file",
+      "file": "Footer().md",
+      "x": 20,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_footer",
+      "type": "file",
+      "file": "Footer.tsx.md",
+      "x": 220,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_cityhero_herostars",
+      "type": "file",
+      "file": "HeroStars().md",
+      "x": 420,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_nav_nav",
+      "type": "file",
+      "file": "Nav().md",
+      "x": 20,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_nav",
+      "type": "file",
+      "file": "Nav.tsx.md",
+      "x": 220,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_app_page_page",
+      "type": "file",
+      "file": "Page().md",
+      "x": 420,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_data_cities_cities",
+      "type": "file",
+      "file": "cities.md",
+      "x": 20,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_data_cities",
+      "type": "file",
+      "file": "cities.ts.md",
+      "x": 220,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_data_cities_citylist",
+      "type": "file",
+      "file": "cityList.md",
+      "x": 420,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_data_cities_cityslugs",
+      "type": "file",
+      "file": "citySlugs.md",
+      "x": 20,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_city_page_generatemetadata",
+      "type": "file",
+      "file": "generateMetadata().md",
+      "x": 220,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_city_page_generatestaticparams",
+      "type": "file",
+      "file": "generateStaticParams().md",
+      "x": 420,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_menus_index_getmenu",
+      "type": "file",
+      "file": "getMenu().md",
+      "x": 20,
+      "y": 640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_city_page_iscityslug",
+      "type": "file",
+      "file": "isCitySlug().md",
+      "x": 220,
+      "y": 640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_data_cities_mapembedsrc",
+      "type": "file",
+      "file": "mapEmbedSrc().md",
+      "x": 420,
+      "y": 640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_city_page_openinghours24",
+      "type": "file",
+      "file": "openingHours24.md",
+      "x": 20,
+      "y": 720,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_app_page",
+      "type": "file",
+      "file": "page.tsx_1.md",
+      "x": 220,
+      "y": 720,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_city_page",
+      "type": "file",
+      "file": "page.tsx.md",
+      "x": 420,
+      "y": 720,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_app_sitemap_sitemap",
+      "type": "file",
+      "file": "sitemap().md",
+      "x": 20,
+      "y": 800,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_app_sitemap",
+      "type": "file",
+      "file": "sitemap.ts.md",
+      "x": 220,
+      "y": 800,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g1",
+      "type": "group",
+      "label": "Community 1",
+      "x": 1400,
+      "y": 0,
+      "width": 1320,
+      "height": 1020,
+      "color": "2"
+    },
+    {
+      "id": "n_package_devdependencies_types_node",
+      "type": "file",
+      "file": "@typesnode.md",
+      "x": 1420,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_devdependencies_types_react",
+      "type": "file",
+      "file": "@typesreact.md",
+      "x": 1620,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_devdependencies_types_react_dom",
+      "type": "file",
+      "file": "@typesreact-dom.md",
+      "x": 1820,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_devdependencies_autoprefixer",
+      "type": "file",
+      "file": "autoprefixer.md",
+      "x": 1420,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts_build",
+      "type": "file",
+      "file": "build.md",
+      "x": 1620,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies",
+      "type": "file",
+      "file": "dependencies.md",
+      "x": 1820,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts_dev",
+      "type": "file",
+      "file": "dev.md",
+      "x": 1420,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_devdependencies",
+      "type": "file",
+      "file": "devDependencies.md",
+      "x": 1620,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_framer_motion",
+      "type": "file",
+      "file": "framer-motion.md",
+      "x": 1820,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts_frames",
+      "type": "file",
+      "file": "frames.md",
+      "x": 1420,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_gsap",
+      "type": "file",
+      "file": "gsap.md",
+      "x": 1620,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts_lint",
+      "type": "file",
+      "file": "lint.md",
+      "x": 1820,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_name",
+      "type": "file",
+      "file": "name.md",
+      "x": 1420,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_next",
+      "type": "file",
+      "file": "next.md",
+      "x": 1620,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package",
+      "type": "file",
+      "file": "package.json.md",
+      "x": 1820,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_devdependencies_postcss",
+      "type": "file",
+      "file": "postcss.md",
+      "x": 1420,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts_prebuild",
+      "type": "file",
+      "file": "prebuild.md",
+      "x": 1620,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts_predev",
+      "type": "file",
+      "file": "predev.md",
+      "x": 1820,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_private",
+      "type": "file",
+      "file": "private.md",
+      "x": 1420,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_react",
+      "type": "file",
+      "file": "react.md",
+      "x": 1620,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_react_dom",
+      "type": "file",
+      "file": "react-dom.md",
+      "x": 1820,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts",
+      "type": "file",
+      "file": "scripts.md",
+      "x": 1420,
+      "y": 640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts_start",
+      "type": "file",
+      "file": "start.md",
+      "x": 1620,
+      "y": 640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_devdependencies_tailwindcss",
+      "type": "file",
+      "file": "tailwindcss.md",
+      "x": 1820,
+      "y": 640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_devdependencies_typescript",
+      "type": "file",
+      "file": "typescript.md",
+      "x": 1420,
+      "y": 720,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_version",
+      "type": "file",
+      "file": "version.md",
+      "x": 1620,
+      "y": 720,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g2",
+      "type": "group",
+      "label": "Community 2",
+      "x": 2800,
+      "y": 0,
+      "width": 1100,
+      "height": 920,
+      "color": "3"
+    },
+    {
+      "id": "n_lib_quest_awardresult",
+      "type": "file",
+      "file": "AwardResult.md",
+      "x": 2820,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_lib_quest_badges",
+      "type": "file",
+      "file": "BADGES.md",
+      "x": 3020,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_lib_quest_badgeid",
+      "type": "file",
+      "file": "BadgeId.md",
+      "x": 3220,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_lib_quest_empty",
+      "type": "file",
+      "file": "EMPTY.md",
+      "x": 2820,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_lib_quest_levels",
+      "type": "file",
+      "file": "LEVELS.md",
+      "x": 3020,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_lib_quest_levelinfo",
+      "type": "file",
+      "file": "LevelInfo.md",
+      "x": 3220,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_lib_quest_questaction",
+      "type": "file",
+      "file": "QuestAction.md",
+      "x": 2820,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_questprovider_questcontext",
+      "type": "file",
+      "file": "QuestContext.md",
+      "x": 3020,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_questprovider_questcontextvalue",
+      "type": "file",
+      "file": "QuestContextValue.md",
+      "x": 3220,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_questprovider_questhud",
+      "type": "file",
+      "file": "QuestHUD().md",
+      "x": 2820,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_questprovider_questprovider",
+      "type": "file",
+      "file": "QuestProvider().md",
+      "x": 3020,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_questprovider",
+      "type": "file",
+      "file": "QuestProvider.tsx.md",
+      "x": 3220,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_lib_quest_queststate",
+      "type": "file",
+      "file": "QuestState.md",
+      "x": 2820,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_questprovider_questtoasts",
+      "type": "file",
+      "file": "QuestToasts().md",
+      "x": 3020,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_questprovider_toast",
+      "type": "file",
+      "file": "Toast.md",
+      "x": 3220,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_lib_quest_xp",
+      "type": "file",
+      "file": "XP.md",
+      "x": 2820,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_lib_quest_applyaction",
+      "type": "file",
+      "file": "applyAction().md",
+      "x": 3020,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_lib_quest_grantbadges",
+      "type": "file",
+      "file": "grantBadges().md",
+      "x": 3220,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_lib_quest_hasbadge",
+      "type": "file",
+      "file": "hasBadge().md",
+      "x": 2820,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_lib_quest_levelfromxp",
+      "type": "file",
+      "file": "levelFromXp().md",
+      "x": 3020,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_lib_quest_loadquest",
+      "type": "file",
+      "file": "loadQuest().md",
+      "x": 3220,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_lib_quest",
+      "type": "file",
+      "file": "quest.ts.md",
+      "x": 2820,
+      "y": 640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_lib_quest_savequest",
+      "type": "file",
+      "file": "saveQuest().md",
+      "x": 3020,
+      "y": 640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g3",
+      "type": "group",
+      "label": "Community 3",
+      "x": 3980,
+      "y": 0,
+      "width": 1100,
+      "height": 820,
+      "color": "4"
+    },
+    {
+      "id": "n_components_menulist_categorymodal",
+      "type": "file",
+      "file": "CategoryModal().md",
+      "x": 4000,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_lib_menutypes_citymenu",
+      "type": "file",
+      "file": "CityMenu.md",
+      "x": 4200,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_lib_menutypes_cityslug",
+      "type": "file",
+      "file": "CitySlug.md",
+      "x": 4400,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_menulist_flagbadges",
+      "type": "file",
+      "file": "FlagBadges().md",
+      "x": 4000,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_lib_menutypes_menucategory",
+      "type": "file",
+      "file": "MenuCategory.md",
+      "x": 4200,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_lib_menutypes_menuflags",
+      "type": "file",
+      "file": "MenuFlags.md",
+      "x": 4400,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_lib_menutypes_menuitem",
+      "type": "file",
+      "file": "MenuItem.md",
+      "x": 4000,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_menulist",
+      "type": "file",
+      "file": "MenuList.tsx.md",
+      "x": 4200,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_menulist_revealwrap",
+      "type": "file",
+      "file": "RevealWrap().md",
+      "x": 4400,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_menus_chennai",
+      "type": "file",
+      "file": "chennai.ts.md",
+      "x": 4000,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_menus_chennai_chennaimenu",
+      "type": "file",
+      "file": "chennaiMenu.md",
+      "x": 4200,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_menus_gandhidham",
+      "type": "file",
+      "file": "gandhidham.ts.md",
+      "x": 4400,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_menus_gandhidham_gandhidhammenu",
+      "type": "file",
+      "file": "gandhidhamMenu.md",
+      "x": 4000,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_menus_index",
+      "type": "file",
+      "file": "index.ts.md",
+      "x": 4200,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_lib_menutypes",
+      "type": "file",
+      "file": "menuTypes.ts.md",
+      "x": 4400,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_menus_index_menus",
+      "type": "file",
+      "file": "menus.md",
+      "x": 4000,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_menulist_stripprices",
+      "type": "file",
+      "file": "stripPrices().md",
+      "x": 4200,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_menus_index_stripprices",
+      "type": "file",
+      "file": "stripPrices()_1.md",
+      "x": 4400,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_menus_thane",
+      "type": "file",
+      "file": "thane.ts.md",
+      "x": 4000,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_menus_thane_thanemenu",
+      "type": "file",
+      "file": "thaneMenu.md",
+      "x": 4200,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g4",
+      "type": "group",
+      "label": "Community 4",
+      "x": 5160,
+      "y": 0,
+      "width": 1100,
+      "height": 820,
+      "color": "5"
+    },
+    {
+      "id": "n_docs_build_log_city_pages",
+      "type": "file",
+      "file": "City Pages thane gandhidham chennai.md",
+      "x": 5180,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_docs_build_log_hero_emojis_removed",
+      "type": "file",
+      "file": "Floating Hero Emojis Removed.md",
+      "x": 5380,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_docs_build_log_gsap_scrolltrigger",
+      "type": "file",
+      "file": "GSAP ScrollTrigger.md",
+      "x": 5580,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_docs_build_log_home_page_journey",
+      "type": "file",
+      "file": "Home Page Editorial Journey.md",
+      "x": 5180,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_readme_india_route_maps_sequence",
+      "type": "file",
+      "file": "India Route Maps Frame Sequence.md",
+      "x": 5380,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_context_knk_website_project_context",
+      "type": "file",
+      "file": "KNK Website Project Context.md",
+      "x": 5580,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_context_knk_website_kill_no_kalorie_brand",
+      "type": "file",
+      "file": "Kill No Kalorie Brand.md",
+      "x": 5180,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_docs_build_log_build_log",
+      "type": "file",
+      "file": "Kill No Kalorie Build Log.md",
+      "x": 5380,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_readme_scrollytelling_project",
+      "type": "file",
+      "file": "Kill No Kalorie Scrollytelling Project.md",
+      "x": 5580,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_docs_build_log_maps_scroll_removed",
+      "type": "file",
+      "file": "Maps Scroll Sequence Removed.md",
+      "x": 5180,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_readme_nextjs_14_app_router",
+      "type": "file",
+      "file": "Next.js 14 App Router.md",
+      "x": 5380,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_context_knk_website_per_city_visual_identity",
+      "type": "file",
+      "file": "Per-City Visual Identity.md",
+      "x": 5580,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_readme_pizza_hero_sequence",
+      "type": "file",
+      "file": "Pizza Hero Frame Sequence.md",
+      "x": 5180,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_docs_build_log_pizza_scroll",
+      "type": "file",
+      "file": "PizzaScroll GSAP Hero.md",
+      "x": 5380,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_docs_build_log_project_goal",
+      "type": "file",
+      "file": "Production Marketing Site Goal.md",
+      "x": 5580,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_docs_build_log_seo_infrastructure",
+      "type": "file",
+      "file": "SEO Infrastructure.md",
+      "x": 5180,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_context_knk_website_scroll_journey_vision",
+      "type": "file",
+      "file": "Scroll-Driven India Journey Vision.md",
+      "x": 5380,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_docs_build_log_scrollsequence_retained_unused",
+      "type": "file",
+      "file": "ScrollSequence Component Retained Unused.md",
+      "x": 5580,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_context_knk_website_three_branch_locations",
+      "type": "file",
+      "file": "Three Branch Locations.md",
+      "x": 5180,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g5",
+      "type": "group",
+      "label": "Community 5",
+      "x": 0,
+      "y": 1200,
+      "width": 1100,
+      "height": 820,
+      "color": "6"
+    },
+    {
+      "id": "n_tsconfig_paths",
+      "type": "file",
+      "file": "@.md",
+      "x": 20,
+      "y": 1280,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_allowjs",
+      "type": "file",
+      "file": "allowJs.md",
+      "x": 220,
+      "y": 1280,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions",
+      "type": "file",
+      "file": "compilerOptions.md",
+      "x": 420,
+      "y": 1280,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_esmoduleinterop",
+      "type": "file",
+      "file": "esModuleInterop.md",
+      "x": 20,
+      "y": 1360,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_exclude",
+      "type": "file",
+      "file": "exclude.md",
+      "x": 220,
+      "y": 1360,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_include",
+      "type": "file",
+      "file": "include.md",
+      "x": 420,
+      "y": 1360,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_incremental",
+      "type": "file",
+      "file": "incremental.md",
+      "x": 20,
+      "y": 1440,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_isolatedmodules",
+      "type": "file",
+      "file": "isolatedModules.md",
+      "x": 220,
+      "y": 1440,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_jsx",
+      "type": "file",
+      "file": "jsx.md",
+      "x": 420,
+      "y": 1440,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_lib",
+      "type": "file",
+      "file": "lib.md",
+      "x": 20,
+      "y": 1520,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_module",
+      "type": "file",
+      "file": "module.md",
+      "x": 220,
+      "y": 1520,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_moduleresolution",
+      "type": "file",
+      "file": "moduleResolution.md",
+      "x": 420,
+      "y": 1520,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_noemit",
+      "type": "file",
+      "file": "noEmit.md",
+      "x": 20,
+      "y": 1600,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_paths",
+      "type": "file",
+      "file": "paths.md",
+      "x": 220,
+      "y": 1600,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_plugins",
+      "type": "file",
+      "file": "plugins.md",
+      "x": 420,
+      "y": 1600,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_resolvejsonmodule",
+      "type": "file",
+      "file": "resolveJsonModule.md",
+      "x": 20,
+      "y": 1680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_skiplibcheck",
+      "type": "file",
+      "file": "skipLibCheck.md",
+      "x": 220,
+      "y": 1680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_strict",
+      "type": "file",
+      "file": "strict.md",
+      "x": 420,
+      "y": 1680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig",
+      "type": "file",
+      "file": "tsconfig.json.md",
+      "x": 20,
+      "y": 1760,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g6",
+      "type": "group",
+      "label": "Community 6",
+      "x": 1400,
+      "y": 1200,
+      "width": 1100,
+      "height": 720,
+      "color": "1"
+    },
+    {
+      "id": "n_components_pizzascroll_base",
+      "type": "file",
+      "file": "BASE.md",
+      "x": 1420,
+      "y": 1280,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_homesections_homesections",
+      "type": "file",
+      "file": "HomeSections().md",
+      "x": 1620,
+      "y": 1280,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_homesections",
+      "type": "file",
+      "file": "HomeSections.tsx.md",
+      "x": 1820,
+      "y": 1280,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_pizzascroll_manifest",
+      "type": "file",
+      "file": "Manifest.md",
+      "x": 1420,
+      "y": 1360,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_menulist_menulist",
+      "type": "file",
+      "file": "MenuList().md",
+      "x": 1620,
+      "y": 1360,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_pizzascroll_pizzascroll",
+      "type": "file",
+      "file": "PizzaScroll().md",
+      "x": 1820,
+      "y": 1360,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_pizzascroll",
+      "type": "file",
+      "file": "PizzaScroll.tsx.md",
+      "x": 1420,
+      "y": 1440,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_questcitytracker_questcitytracker",
+      "type": "file",
+      "file": "QuestCityTracker().md",
+      "x": 1620,
+      "y": 1440,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_questcitytracker",
+      "type": "file",
+      "file": "QuestCityTracker.tsx.md",
+      "x": 1820,
+      "y": 1440,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_reveal_reveal",
+      "type": "file",
+      "file": "Reveal().md",
+      "x": 1420,
+      "y": 1520,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_reveal",
+      "type": "file",
+      "file": "Reveal.tsx.md",
+      "x": 1620,
+      "y": 1520,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_homesections_season",
+      "type": "file",
+      "file": "Season.md",
+      "x": 1820,
+      "y": 1520,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_tiltcard_tiltcard",
+      "type": "file",
+      "file": "TiltCard().md",
+      "x": 1420,
+      "y": 1600,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_tiltcard",
+      "type": "file",
+      "file": "TiltCard.tsx.md",
+      "x": 1620,
+      "y": 1600,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_pizzascroll_drawimagecover",
+      "type": "file",
+      "file": "drawImageCover().md",
+      "x": 1820,
+      "y": 1600,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_homesections_seasonalitems",
+      "type": "file",
+      "file": "seasonalItems.md",
+      "x": 1420,
+      "y": 1680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_homesections_signatures",
+      "type": "file",
+      "file": "signatures.md",
+      "x": 1620,
+      "y": 1680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_questprovider_usequest",
+      "type": "file",
+      "file": "useQuest().md",
+      "x": 1820,
+      "y": 1680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g7",
+      "type": "group",
+      "label": "Community 7",
+      "x": 2800,
+      "y": 1200,
+      "width": 880,
+      "height": 520,
+      "color": "2"
+    },
+    {
+      "id": "n_context_knk_website_branch_specific_pricing",
+      "type": "file",
+      "file": "Branch-Specific Menu Pricing.md",
+      "x": 2820,
+      "y": 1280,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_main_menu_knk_aug2025_chennai_menu_source",
+      "type": "file",
+      "file": "Chennai Nungambakkam Main Menu Aug 2025.md",
+      "x": 3020,
+      "y": 1280,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_main_menu_knk_aug2025_chennai_nungambakkam",
+      "type": "file",
+      "file": "Chennai Nungambakkam Menu.md",
+      "x": 3220,
+      "y": 1280,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_menu_knk_ganhdidham_gandhidham_branch_menu",
+      "type": "file",
+      "file": "Gandhidham Branch Menu_1.md",
+      "x": 2820,
+      "y": 1360,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_menu_knk_ganhdidham_gandhidham_menu_source",
+      "type": "file",
+      "file": "Gandhidham Branch Menu.md",
+      "x": 3020,
+      "y": 1360,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_docs_build_log_menu_prices_stripped",
+      "type": "file",
+      "file": "Menu Prices Stripped from UI.md",
+      "x": 3220,
+      "y": 1360,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_docs_build_log_menu_system",
+      "type": "file",
+      "file": "Structured Menu System.md",
+      "x": 2820,
+      "y": 1440,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_menu_knk_thane_2024_1_thane_branch_menu",
+      "type": "file",
+      "file": "Thane Branch Menu.md",
+      "x": 3020,
+      "y": 1440,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_menu_knk_thane_2024_1_thane_menu_source",
+      "type": "file",
+      "file": "Thane Branch Menu 2024.md",
+      "x": 3220,
+      "y": 1440,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_docs_build_log_typescript_data_modules",
+      "type": "file",
+      "file": "TypeScript Data Modules.md",
+      "x": 2820,
+      "y": 1520,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g8",
+      "type": "group",
+      "label": "Community 8",
+      "x": 3980,
+      "y": 1200,
+      "width": 660,
+      "height": 420,
+      "color": "3"
+    },
+    {
+      "id": "n_app_layout_rootlayout",
+      "type": "file",
+      "file": "RootLayout().md",
+      "x": 4000,
+      "y": 1280,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_scrollprogress_scrollprogress",
+      "type": "file",
+      "file": "ScrollProgress().md",
+      "x": 4200,
+      "y": 1280,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_scrollprogress",
+      "type": "file",
+      "file": "ScrollProgress.tsx.md",
+      "x": 4400,
+      "y": 1280,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_app_layout_anton",
+      "type": "file",
+      "file": "anton.md",
+      "x": 4000,
+      "y": 1360,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_app_layout_inter",
+      "type": "file",
+      "file": "inter.md",
+      "x": 4200,
+      "y": 1360,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_app_layout_jetbrains",
+      "type": "file",
+      "file": "jetbrains.md",
+      "x": 4400,
+      "y": 1360,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_app_layout",
+      "type": "file",
+      "file": "layout.tsx.md",
+      "x": 4000,
+      "y": 1440,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_app_layout_metadata",
+      "type": "file",
+      "file": "metadata.md",
+      "x": 4200,
+      "y": 1440,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g9",
+      "type": "group",
+      "label": "Community 9",
+      "x": 5160,
+      "y": 1200,
+      "width": 660,
+      "height": 400,
+      "color": "4"
+    },
+    {
+      "id": "n_components_scrollsequence_manifest",
+      "type": "file",
+      "file": "Manifest_1.md",
+      "x": 5180,
+      "y": 1280,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_scrollsequence_props",
+      "type": "file",
+      "file": "Props.md",
+      "x": 5380,
+      "y": 1280,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_scrollsequence_renderprops",
+      "type": "file",
+      "file": "RenderProps.md",
+      "x": 5580,
+      "y": 1280,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_scrollsequence_scrollsequence",
+      "type": "file",
+      "file": "ScrollSequence().md",
+      "x": 5180,
+      "y": 1360,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_scrollsequence",
+      "type": "file",
+      "file": "ScrollSequence.tsx.md",
+      "x": 5380,
+      "y": 1360,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_scrollsequence_drawimagecontain",
+      "type": "file",
+      "file": "drawImageContain().md",
+      "x": 5580,
+      "y": 1360,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g10",
+      "type": "group",
+      "label": "Community 10",
+      "x": 0,
+      "y": 2100,
+      "width": 600,
+      "height": 400,
+      "color": "5"
+    },
+    {
+      "id": "n_city_loading_loading",
+      "type": "file",
+      "file": "Loading().md",
+      "x": 20,
+      "y": 2180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_skeleton_skeleton",
+      "type": "file",
+      "file": "Skeleton().md",
+      "x": 220,
+      "y": 2180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_components_skeleton",
+      "type": "file",
+      "file": "Skeleton.tsx.md",
+      "x": 420,
+      "y": 2180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_city_loading",
+      "type": "file",
+      "file": "loading.tsx.md",
+      "x": 20,
+      "y": 2260,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g11",
+      "type": "group",
+      "label": "Community 11",
+      "x": 1400,
+      "y": 2100,
+      "width": 600,
+      "height": 400,
+      "color": "6"
+    },
+    {
+      "id": "n_readme_framer_motion",
+      "type": "file",
+      "file": "Framer Motion.md",
+      "x": 1420,
+      "y": 2180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_docs_build_log_indulgence_quest",
+      "type": "file",
+      "file": "Indulgence Quest Gamification.md",
+      "x": 1620,
+      "y": 2180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_docs_build_log_quest_badge_emojis_removed",
+      "type": "file",
+      "file": "Quest Badge Emojis Replaced.md",
+      "x": 1820,
+      "y": 2180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_docs_build_log_quest_localstorage",
+      "type": "file",
+      "file": "Quest localStorage State.md",
+      "x": 1420,
+      "y": 2260,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g12",
+      "type": "group",
+      "label": "Community 12",
+      "x": 2800,
+      "y": 2100,
+      "width": 600,
+      "height": 400,
+      "color": "1"
+    },
+    {
+      "id": "n_scripts_generate_frame_manifest_root",
+      "type": "file",
+      "file": "ROOT.md",
+      "x": 2820,
+      "y": 2180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_generate_frame_manifest",
+      "type": "file",
+      "file": "generate-frame-manifest.mjs.md",
+      "x": 3020,
+      "y": 2180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_generate_frame_manifest_main",
+      "type": "file",
+      "file": "main().md",
+      "x": 3220,
+      "y": 2180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_generate_frame_manifest_naturalsort",
+      "type": "file",
+      "file": "naturalSort().md",
+      "x": 2820,
+      "y": 2260,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g13",
+      "type": "group",
+      "label": "Community 13",
+      "x": 3980,
+      "y": 2100,
+      "width": 600,
+      "height": 400,
+      "color": "2"
+    },
+    {
+      "id": "n_app_loading_loading",
+      "type": "file",
+      "file": "Loading()_1.md",
+      "x": 4000,
+      "y": 2180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_app_loading",
+      "type": "file",
+      "file": "loading.tsx_1.md",
+      "x": 4200,
+      "y": 2180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g14",
+      "type": "group",
+      "label": "Community 14",
+      "x": 5160,
+      "y": 2100,
+      "width": 600,
+      "height": 400,
+      "color": "3"
+    },
+    {
+      "id": "n_app_robots_robots",
+      "type": "file",
+      "file": "robots().md",
+      "x": 5180,
+      "y": 2180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_app_robots",
+      "type": "file",
+      "file": "robots.ts.md",
+      "x": 5380,
+      "y": 2180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g15",
+      "type": "group",
+      "label": "Community 15",
+      "x": 0,
+      "y": 2580,
+      "width": 600,
+      "height": 400,
+      "color": "4"
+    },
+    {
+      "id": "n_context_knk_website_django_postgresql_vision",
+      "type": "file",
+      "file": "Django PostgreSQL Backend Vision.md",
+      "x": 20,
+      "y": 2660,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_docs_build_log_no_backend_architecture",
+      "type": "file",
+      "file": "No Backend Marketing Architecture.md",
+      "x": 220,
+      "y": 2660,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g16",
+      "type": "group",
+      "label": "Community 16",
+      "x": 1400,
+      "y": 2580,
+      "width": 600,
+      "height": 400,
+      "color": "5"
+    },
+    {
+      "id": "n_next_config",
+      "type": "file",
+      "file": "next.config.mjs.md",
+      "x": 1420,
+      "y": 2660,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_next_config_nextconfig",
+      "type": "file",
+      "file": "nextConfig.md",
+      "x": 1620,
+      "y": 2660,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g17",
+      "type": "group",
+      "label": "Community 17",
+      "x": 2800,
+      "y": 2580,
+      "width": 600,
+      "height": 400,
+      "color": "6"
+    },
+    {
+      "id": "n_tailwind_config_config",
+      "type": "file",
+      "file": "config.md",
+      "x": 2820,
+      "y": 2660,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tailwind_config",
+      "type": "file",
+      "file": "tailwind.config.ts.md",
+      "x": 3020,
+      "y": 2660,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g18",
+      "type": "group",
+      "label": "Community 18",
+      "x": 3980,
+      "y": 2580,
+      "width": 600,
+      "height": 400,
+      "color": "1"
+    },
+    {
+      "id": "n_context_knk_website_dual_desktop_mobile_strategy",
+      "type": "file",
+      "file": "Dual Desktop Mobile Experience Strategy.md",
+      "x": 4000,
+      "y": 2660,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g19",
+      "type": "group",
+      "label": "Community 19",
+      "x": 5160,
+      "y": 2580,
+      "width": 600,
+      "height": 400,
+      "color": "2"
+    },
+    {
+      "id": "n_context_knk_website_vegetarian_menu",
+      "type": "file",
+      "file": "Fully Vegetarian Menu.md",
+      "x": 5180,
+      "y": 2660,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g20",
+      "type": "group",
+      "label": "Community 20",
+      "x": 0,
+      "y": 3060,
+      "width": 600,
+      "height": 400,
+      "color": "3"
+    },
+    {
+      "id": "n_docs_build_log_city_reviews_placement",
+      "type": "file",
+      "file": "City Reviews Above Menu.md",
+      "x": 20,
+      "y": 3140,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g21",
+      "type": "group",
+      "label": "Community 21",
+      "x": 1400,
+      "y": 3060,
+      "width": 600,
+      "height": 400,
+      "color": "4"
+    },
+    {
+      "id": "n_docs_build_log_loading_skeletons",
+      "type": "file",
+      "file": "Route Loading Skeletons.md",
+      "x": 1420,
+      "y": 3140,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g22",
+      "type": "group",
+      "label": "Community 22",
+      "x": 2800,
+      "y": 3060,
+      "width": 600,
+      "height": 400,
+      "color": "5"
+    },
+    {
+      "id": "n_docs_build_log_tailwind_css",
+      "type": "file",
+      "file": "Tailwind CSS Styling.md",
+      "x": 2820,
+      "y": 3140,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g23",
+      "type": "group",
+      "label": "Community 23",
+      "x": 3980,
+      "y": 3060,
+      "width": 600,
+      "height": 400,
+      "color": "6"
+    },
+    {
+      "id": "n_postcss_config",
+      "type": "file",
+      "file": "postcss.config.mjs.md",
+      "x": 4000,
+      "y": 3140,
+      "width": 180,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_city_loading_city_loading_loading",
+      "fromNode": "n_city_loading",
+      "toNode": "n_city_loading_loading",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_city_loading_components_nav",
+      "fromNode": "n_city_loading",
+      "toNode": "n_components_nav",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_city_loading_components_skeleton",
+      "fromNode": "n_city_loading",
+      "toNode": "n_components_skeleton",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_city_loading_components_skeleton_skeleton",
+      "fromNode": "n_city_loading",
+      "toNode": "n_components_skeleton_skeleton",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_city_page_city_page_citypage",
+      "fromNode": "n_city_page",
+      "toNode": "n_city_page_citypage",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_city_page_city_page_generatemetadata",
+      "fromNode": "n_city_page",
+      "toNode": "n_city_page_generatemetadata",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_city_page_city_page_generatestaticparams",
+      "fromNode": "n_city_page",
+      "toNode": "n_city_page_generatestaticparams",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_city_page_city_page_iscityslug",
+      "fromNode": "n_city_page",
+      "toNode": "n_city_page_iscityslug",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_city_page_city_page_openinghours24",
+      "fromNode": "n_city_page",
+      "toNode": "n_city_page_openinghours24",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_city_page_components_cityhero",
+      "fromNode": "n_city_page",
+      "toNode": "n_components_cityhero",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_city_page_components_cityhero_citycontact",
+      "fromNode": "n_city_page",
+      "toNode": "n_components_cityhero_citycontact",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_city_page_components_cityreviews",
+      "fromNode": "n_city_page",
+      "toNode": "n_components_cityreviews",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_city_page_components_footer",
+      "fromNode": "n_city_page",
+      "toNode": "n_components_footer",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_city_page_components_footer_footer",
+      "fromNode": "n_city_page",
+      "toNode": "n_components_footer_footer",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_city_page_components_menulist",
+      "fromNode": "n_city_page",
+      "toNode": "n_components_menulist",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_city_page_components_nav",
+      "fromNode": "n_city_page",
+      "toNode": "n_components_nav",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_city_page_components_questcitytracker",
+      "fromNode": "n_city_page",
+      "toNode": "n_components_questcitytracker",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_city_page_components_questcitytracker_questcitytracker",
+      "fromNode": "n_city_page",
+      "toNode": "n_components_questcitytracker_questcitytracker",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_city_page_data_cities",
+      "fromNode": "n_city_page",
+      "toNode": "n_data_cities",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_city_page_data_cities_cities",
+      "fromNode": "n_city_page",
+      "toNode": "n_data_cities_cities",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_city_page_data_cities_cityslugs",
+      "fromNode": "n_city_page",
+      "toNode": "n_data_cities_cityslugs",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_city_page_lib_menutypes",
+      "fromNode": "n_city_page",
+      "toNode": "n_lib_menutypes",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_city_page_lib_menutypes_cityslug",
+      "fromNode": "n_city_page",
+      "toNode": "n_lib_menutypes_cityslug",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_city_page_menus_index",
+      "fromNode": "n_city_page",
+      "toNode": "n_menus_index",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_city_page_menus_index_getmenu",
+      "fromNode": "n_city_page",
+      "toNode": "n_menus_index_getmenu",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_city_page_iscityslug_city_page_citypage",
+      "fromNode": "n_city_page_iscityslug",
+      "toNode": "n_city_page_citypage",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_city_page_iscityslug_city_page_generatemetadata",
+      "fromNode": "n_city_page_iscityslug",
+      "toNode": "n_city_page_generatemetadata",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_city_page_citypage_menus_index_getmenu",
+      "fromNode": "n_city_page_citypage",
+      "toNode": "n_menus_index_getmenu",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_app_layout_app_layout_anton",
+      "fromNode": "n_app_layout",
+      "toNode": "n_app_layout_anton",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_app_layout_app_layout_inter",
+      "fromNode": "n_app_layout",
+      "toNode": "n_app_layout_inter",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_app_layout_app_layout_jetbrains",
+      "fromNode": "n_app_layout",
+      "toNode": "n_app_layout_jetbrains",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_app_layout_app_layout_metadata",
+      "fromNode": "n_app_layout",
+      "toNode": "n_app_layout_metadata",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_app_layout_app_layout_rootlayout",
+      "fromNode": "n_app_layout",
+      "toNode": "n_app_layout_rootlayout",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_app_layout_components_questprovider",
+      "fromNode": "n_app_layout",
+      "toNode": "n_components_questprovider",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_app_layout_components_scrollprogress",
+      "fromNode": "n_app_layout",
+      "toNode": "n_components_scrollprogress",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_app_layout_components_scrollprogress_scrollprogress",
+      "fromNode": "n_app_layout",
+      "toNode": "n_components_scrollprogress_scrollprogress",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_app_loading_app_loading_loading",
+      "fromNode": "n_app_loading",
+      "toNode": "n_app_loading_loading",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_app_page_app_page_page",
+      "fromNode": "n_app_page",
+      "toNode": "n_app_page_page",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_app_page_components_footer",
+      "fromNode": "n_app_page",
+      "toNode": "n_components_footer",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_app_page_components_footer_footer",
+      "fromNode": "n_app_page",
+      "toNode": "n_components_footer_footer",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_app_page_components_homesections",
+      "fromNode": "n_app_page",
+      "toNode": "n_components_homesections",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_app_page_components_nav",
+      "fromNode": "n_app_page",
+      "toNode": "n_components_nav",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_app_page_components_pizzascroll",
+      "fromNode": "n_app_page",
+      "toNode": "n_components_pizzascroll",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_app_robots_app_robots_robots",
+      "fromNode": "n_app_robots",
+      "toNode": "n_app_robots_robots",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_app_sitemap_app_sitemap_sitemap",
+      "fromNode": "n_app_sitemap",
+      "toNode": "n_app_sitemap_sitemap",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_app_sitemap_data_cities",
+      "fromNode": "n_app_sitemap",
+      "toNode": "n_data_cities",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_app_sitemap_data_cities_cityslugs",
+      "fromNode": "n_app_sitemap",
+      "toNode": "n_data_cities_cityslugs",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_components_animatedcounter_components_animatedcounter_animatedcounter",
+      "fromNode": "n_components_animatedcounter",
+      "toNode": "n_components_animatedcounter_animatedcounter",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_components_animatedcounter_components_cityreviews",
+      "fromNode": "n_components_animatedcounter",
+      "toNode": "n_components_cityreviews",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_components_cityhero_components_cityhero_citycontact",
+      "fromNode": "n_components_cityhero",
+      "toNode": "n_components_cityhero_citycontact",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_components_cityhero_components_cityhero_cityhero",
+      "fromNode": "n_components_cityhero",
+      "toNode": "n_components_cityhero_cityhero",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_components_cityhero_components_cityhero_herostars",
+      "fromNode": "n_components_cityhero",
+      "toNode": "n_components_cityhero_herostars",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_components_cityhero_data_cities",
+      "fromNode": "n_components_cityhero",
+      "toNode": "n_data_cities",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_components_cityhero_data_cities_mapembedsrc",
+      "fromNode": "n_components_cityhero",
+      "toNode": "n_data_cities_mapembedsrc",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_components_cityhero_lib_menutypes",
+      "fromNode": "n_components_cityhero",
+      "toNode": "n_lib_menutypes",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_components_cityhero_lib_menutypes_city",
+      "fromNode": "n_components_cityhero",
+      "toNode": "n_lib_menutypes_city",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_components_cityhero_citycontact_data_cities_mapembedsrc",
+      "fromNode": "n_components_cityhero_citycontact",
+      "toNode": "n_data_cities_mapembedsrc",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_components_cityreviews_components_cityreviews_cityreviews",
+      "fromNode": "n_components_cityreviews",
+      "toNode": "n_components_cityreviews_cityreviews",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_components_cityreviews_lib_menutypes",
+      "fromNode": "n_components_cityreviews",
+      "toNode": "n_lib_menutypes",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_components_cityreviews_lib_menutypes_city",
+      "fromNode": "n_components_cityreviews",
+      "toNode": "n_lib_menutypes_city",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_components_footer_components_footer_footer",
+      "fromNode": "n_components_footer",
+      "toNode": "n_components_footer_footer",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_components_footer_data_cities",
+      "fromNode": "n_components_footer",
+      "toNode": "n_data_cities",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_components_footer_data_cities_citylist",
+      "fromNode": "n_components_footer",
+      "toNode": "n_data_cities_citylist",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_components_homesections_components_homesections_homesections",
+      "fromNode": "n_components_homesections",
+      "toNode": "n_components_homesections_homesections",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_components_homesections_components_homesections_season",
+      "fromNode": "n_components_homesections",
+      "toNode": "n_components_homesections_season",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_components_homesections_components_homesections_seasonalitems",
+      "fromNode": "n_components_homesections",
+      "toNode": "n_components_homesections_seasonalitems",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_components_homesections_components_homesections_signatures",
+      "fromNode": "n_components_homesections",
+      "toNode": "n_components_homesections_signatures",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_components_homesections_components_questprovider",
+      "fromNode": "n_components_homesections",
+      "toNode": "n_components_questprovider",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_components_homesections_components_questprovider_usequest",
+      "fromNode": "n_components_homesections",
+      "toNode": "n_components_questprovider_usequest",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_components_homesections_components_reveal",
+      "fromNode": "n_components_homesections",
+      "toNode": "n_components_reveal",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_components_homesections_components_reveal_reveal",
+      "fromNode": "n_components_homesections",
+      "toNode": "n_components_reveal_reveal",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_components_homesections_components_tiltcard",
+      "fromNode": "n_components_homesections",
+      "toNode": "n_components_tiltcard",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_components_homesections_components_tiltcard_tiltcard",
+      "fromNode": "n_components_homesections",
+      "toNode": "n_components_tiltcard_tiltcard",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_components_homesections_data_cities",
+      "fromNode": "n_components_homesections",
+      "toNode": "n_data_cities",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_components_homesections_data_cities_citylist",
+      "fromNode": "n_components_homesections",
+      "toNode": "n_data_cities_citylist",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_components_homesections_homesections_components_questprovider_usequest",
+      "fromNode": "n_components_homesections_homesections",
+      "toNode": "n_components_questprovider_usequest",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_components_menulist_components_menulist_categorymodal",
+      "fromNode": "n_components_menulist",
+      "toNode": "n_components_menulist_categorymodal",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_components_menulist_components_menulist_flagbadges",
+      "fromNode": "n_components_menulist",
+      "toNode": "n_components_menulist_flagbadges",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_components_menulist_components_menulist_menulist",
+      "fromNode": "n_components_menulist",
+      "toNode": "n_components_menulist_menulist",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_components_menulist_components_menulist_revealwrap",
+      "fromNode": "n_components_menulist",
+      "toNode": "n_components_menulist_revealwrap",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_components_menulist_components_menulist_stripprices",
+      "fromNode": "n_components_menulist",
+      "toNode": "n_components_menulist_stripprices",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_components_menulist_components_questprovider",
+      "fromNode": "n_components_menulist",
+      "toNode": "n_components_questprovider",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_components_menulist_components_questprovider_usequest",
+      "fromNode": "n_components_menulist",
+      "toNode": "n_components_questprovider_usequest",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_components_menulist_components_tiltcard",
+      "fromNode": "n_components_menulist",
+      "toNode": "n_components_tiltcard",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_components_menulist_components_tiltcard_tiltcard",
+      "fromNode": "n_components_menulist",
+      "toNode": "n_components_tiltcard_tiltcard",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_components_menulist_lib_menutypes",
+      "fromNode": "n_components_menulist",
+      "toNode": "n_lib_menutypes",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_components_menulist_lib_menutypes_citymenu",
+      "fromNode": "n_components_menulist",
+      "toNode": "n_lib_menutypes_citymenu",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_components_menulist_lib_menutypes_cityslug",
+      "fromNode": "n_components_menulist",
+      "toNode": "n_lib_menutypes_cityslug",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_components_menulist_lib_menutypes_menucategory",
+      "fromNode": "n_components_menulist",
+      "toNode": "n_lib_menutypes_menucategory",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_components_menulist_lib_menutypes_menuflags",
+      "fromNode": "n_components_menulist",
+      "toNode": "n_lib_menutypes_menuflags",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_components_menulist_stripprices_components_menulist_categorymodal",
+      "fromNode": "n_components_menulist_stripprices",
+      "toNode": "n_components_menulist_categorymodal",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_components_menulist_menulist_components_questprovider_usequest",
+      "fromNode": "n_components_menulist_menulist",
+      "toNode": "n_components_questprovider_usequest",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_components_nav_components_nav_nav",
+      "fromNode": "n_components_nav",
+      "toNode": "n_components_nav_nav",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_components_nav_data_cities",
+      "fromNode": "n_components_nav",
+      "toNode": "n_data_cities",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_components_nav_data_cities_citylist",
+      "fromNode": "n_components_nav",
+      "toNode": "n_data_cities_citylist",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_components_nav_lib_menutypes",
+      "fromNode": "n_components_nav",
+      "toNode": "n_lib_menutypes",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_components_nav_lib_menutypes_cityslug",
+      "fromNode": "n_components_nav",
+      "toNode": "n_lib_menutypes_cityslug",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_components_pizzascroll_components_pizzascroll_base",
+      "fromNode": "n_components_pizzascroll",
+      "toNode": "n_components_pizzascroll_base",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_components_pizzascroll_components_pizzascroll_drawimagecover",
+      "fromNode": "n_components_pizzascroll",
+      "toNode": "n_components_pizzascroll_drawimagecover",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_components_pizzascroll_components_pizzascroll_manifest",
+      "fromNode": "n_components_pizzascroll",
+      "toNode": "n_components_pizzascroll_manifest",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_components_pizzascroll_components_pizzascroll_pizzascroll",
+      "fromNode": "n_components_pizzascroll",
+      "toNode": "n_components_pizzascroll_pizzascroll",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_components_pizzascroll_components_questprovider",
+      "fromNode": "n_components_pizzascroll",
+      "toNode": "n_components_questprovider",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_components_pizzascroll_components_questprovider_usequest",
+      "fromNode": "n_components_pizzascroll",
+      "toNode": "n_components_questprovider_usequest",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_components_pizzascroll_pizzascroll_components_questprovider_usequest",
+      "fromNode": "n_components_pizzascroll_pizzascroll",
+      "toNode": "n_components_questprovider_usequest",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_components_questcitytracker_components_questcitytracker_questcitytracker",
+      "fromNode": "n_components_questcitytracker",
+      "toNode": "n_components_questcitytracker_questcitytracker",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_components_questcitytracker_components_questprovider",
+      "fromNode": "n_components_questcitytracker",
+      "toNode": "n_components_questprovider",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_components_questcitytracker_components_questprovider_usequest",
+      "fromNode": "n_components_questcitytracker",
+      "toNode": "n_components_questprovider_usequest",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_components_questcitytracker_lib_menutypes",
+      "fromNode": "n_components_questcitytracker",
+      "toNode": "n_lib_menutypes",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_components_questcitytracker_lib_menutypes_cityslug",
+      "fromNode": "n_components_questcitytracker",
+      "toNode": "n_lib_menutypes_cityslug",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_components_questcitytracker_questcitytracker_components_questprovider_usequest",
+      "fromNode": "n_components_questcitytracker_questcitytracker",
+      "toNode": "n_components_questprovider_usequest",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_components_questprovider_components_questprovider_questcontext",
+      "fromNode": "n_components_questprovider",
+      "toNode": "n_components_questprovider_questcontext",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_components_questprovider_components_questprovider_questcontextvalue",
+      "fromNode": "n_components_questprovider",
+      "toNode": "n_components_questprovider_questcontextvalue",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_components_questprovider_components_questprovider_questhud",
+      "fromNode": "n_components_questprovider",
+      "toNode": "n_components_questprovider_questhud",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_components_questprovider_components_questprovider_questprovider",
+      "fromNode": "n_components_questprovider",
+      "toNode": "n_components_questprovider_questprovider",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_components_questprovider_components_questprovider_questtoasts",
+      "fromNode": "n_components_questprovider",
+      "toNode": "n_components_questprovider_questtoasts",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_components_questprovider_components_questprovider_toast",
+      "fromNode": "n_components_questprovider",
+      "toNode": "n_components_questprovider_toast",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_components_questprovider_components_questprovider_usequest",
+      "fromNode": "n_components_questprovider",
+      "toNode": "n_components_questprovider_usequest",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_components_questprovider_lib_quest",
+      "fromNode": "n_components_questprovider",
+      "toNode": "n_lib_quest",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_components_questprovider_lib_quest_applyaction",
+      "fromNode": "n_components_questprovider",
+      "toNode": "n_lib_quest_applyaction",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_components_questprovider_lib_quest_awardresult",
+      "fromNode": "n_components_questprovider",
+      "toNode": "n_lib_quest_awardresult",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_components_questprovider_lib_quest_badgeid",
+      "fromNode": "n_components_questprovider",
+      "toNode": "n_lib_quest_badgeid",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_components_questprovider_lib_quest_badges",
+      "fromNode": "n_components_questprovider",
+      "toNode": "n_lib_quest_badges",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_components_questprovider_lib_quest_levelfromxp",
+      "fromNode": "n_components_questprovider",
+      "toNode": "n_lib_quest_levelfromxp",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_components_questprovider_lib_quest_levelinfo",
+      "fromNode": "n_components_questprovider",
+      "toNode": "n_lib_quest_levelinfo",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_components_questprovider_lib_quest_loadquest",
+      "fromNode": "n_components_questprovider",
+      "toNode": "n_lib_quest_loadquest",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_components_questprovider_lib_quest_questaction",
+      "fromNode": "n_components_questprovider",
+      "toNode": "n_lib_quest_questaction",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_components_questprovider_lib_quest_queststate",
+      "fromNode": "n_components_questprovider",
+      "toNode": "n_lib_quest_queststate",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_components_questprovider_lib_quest_savequest",
+      "fromNode": "n_components_questprovider",
+      "toNode": "n_lib_quest_savequest",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_components_reveal_components_reveal_reveal",
+      "fromNode": "n_components_reveal",
+      "toNode": "n_components_reveal_reveal",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_components_scrollprogress_components_scrollprogress_scrollprogress",
+      "fromNode": "n_components_scrollprogress",
+      "toNode": "n_components_scrollprogress_scrollprogress",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_components_scrollsequence_components_scrollsequence_drawimagecontain",
+      "fromNode": "n_components_scrollsequence",
+      "toNode": "n_components_scrollsequence_drawimagecontain",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_components_scrollsequence_components_scrollsequence_manifest",
+      "fromNode": "n_components_scrollsequence",
+      "toNode": "n_components_scrollsequence_manifest",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_components_scrollsequence_components_scrollsequence_props",
+      "fromNode": "n_components_scrollsequence",
+      "toNode": "n_components_scrollsequence_props",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_components_scrollsequence_components_scrollsequence_renderprops",
+      "fromNode": "n_components_scrollsequence",
+      "toNode": "n_components_scrollsequence_renderprops",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_components_scrollsequence_components_scrollsequence_scrollsequence",
+      "fromNode": "n_components_scrollsequence",
+      "toNode": "n_components_scrollsequence_scrollsequence",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_components_skeleton_components_skeleton_skeleton",
+      "fromNode": "n_components_skeleton",
+      "toNode": "n_components_skeleton_skeleton",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_components_tiltcard_components_tiltcard_tiltcard",
+      "fromNode": "n_components_tiltcard",
+      "toNode": "n_components_tiltcard_tiltcard",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_data_cities_data_cities_cities",
+      "fromNode": "n_data_cities",
+      "toNode": "n_data_cities_cities",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_data_cities_data_cities_citylist",
+      "fromNode": "n_data_cities",
+      "toNode": "n_data_cities_citylist",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_data_cities_data_cities_cityslugs",
+      "fromNode": "n_data_cities",
+      "toNode": "n_data_cities_cityslugs",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_data_cities_data_cities_mapembedsrc",
+      "fromNode": "n_data_cities",
+      "toNode": "n_data_cities_mapembedsrc",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_data_cities_lib_menutypes",
+      "fromNode": "n_data_cities",
+      "toNode": "n_lib_menutypes",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_data_cities_lib_menutypes_city",
+      "fromNode": "n_data_cities",
+      "toNode": "n_lib_menutypes_city",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_data_cities_lib_menutypes_cityslug",
+      "fromNode": "n_data_cities",
+      "toNode": "n_lib_menutypes_cityslug",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_menus_chennai_lib_menutypes",
+      "fromNode": "n_menus_chennai",
+      "toNode": "n_lib_menutypes",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_menus_chennai_lib_menutypes_citymenu",
+      "fromNode": "n_menus_chennai",
+      "toNode": "n_lib_menutypes_citymenu",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_menus_chennai_menus_chennai_chennaimenu",
+      "fromNode": "n_menus_chennai",
+      "toNode": "n_menus_chennai_chennaimenu",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_menus_chennai_menus_index",
+      "fromNode": "n_menus_chennai",
+      "toNode": "n_menus_index",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_menus_chennai_chennaimenu_menus_index",
+      "fromNode": "n_menus_chennai_chennaimenu",
+      "toNode": "n_menus_index",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_menus_gandhidham_lib_menutypes",
+      "fromNode": "n_menus_gandhidham",
+      "toNode": "n_lib_menutypes",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_menus_gandhidham_lib_menutypes_citymenu",
+      "fromNode": "n_menus_gandhidham",
+      "toNode": "n_lib_menutypes_citymenu",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_menus_gandhidham_menus_gandhidham_gandhidhammenu",
+      "fromNode": "n_menus_gandhidham",
+      "toNode": "n_menus_gandhidham_gandhidhammenu",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_menus_gandhidham_menus_index",
+      "fromNode": "n_menus_gandhidham",
+      "toNode": "n_menus_index",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_menus_gandhidham_gandhidhammenu_menus_index",
+      "fromNode": "n_menus_gandhidham_gandhidhammenu",
+      "toNode": "n_menus_index",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_menus_index_lib_menutypes",
+      "fromNode": "n_menus_index",
+      "toNode": "n_lib_menutypes",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_menus_index_lib_menutypes_citymenu",
+      "fromNode": "n_menus_index",
+      "toNode": "n_lib_menutypes_citymenu",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_menus_index_lib_menutypes_cityslug",
+      "fromNode": "n_menus_index",
+      "toNode": "n_lib_menutypes_cityslug",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_menus_index_menus_index_getmenu",
+      "fromNode": "n_menus_index",
+      "toNode": "n_menus_index_getmenu",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_menus_index_menus_index_menus",
+      "fromNode": "n_menus_index",
+      "toNode": "n_menus_index_menus",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_menus_index_menus_index_stripprices",
+      "fromNode": "n_menus_index",
+      "toNode": "n_menus_index_stripprices",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_menus_index_menus_thane",
+      "fromNode": "n_menus_index",
+      "toNode": "n_menus_thane",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_menus_index_menus_thane_thanemenu",
+      "fromNode": "n_menus_index",
+      "toNode": "n_menus_thane_thanemenu",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_menus_thane_lib_menutypes",
+      "fromNode": "n_menus_thane",
+      "toNode": "n_lib_menutypes",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_menus_thane_lib_menutypes_citymenu",
+      "fromNode": "n_menus_thane",
+      "toNode": "n_lib_menutypes_citymenu",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_menus_thane_menus_thane_thanemenu",
+      "fromNode": "n_menus_thane",
+      "toNode": "n_menus_thane_thanemenu",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_lib_menutypes_lib_menutypes_city",
+      "fromNode": "n_lib_menutypes",
+      "toNode": "n_lib_menutypes_city",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_lib_menutypes_lib_menutypes_citymenu",
+      "fromNode": "n_lib_menutypes",
+      "toNode": "n_lib_menutypes_citymenu",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_lib_menutypes_lib_menutypes_cityslug",
+      "fromNode": "n_lib_menutypes",
+      "toNode": "n_lib_menutypes_cityslug",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_lib_menutypes_lib_menutypes_menucategory",
+      "fromNode": "n_lib_menutypes",
+      "toNode": "n_lib_menutypes_menucategory",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_lib_menutypes_lib_menutypes_menuflags",
+      "fromNode": "n_lib_menutypes",
+      "toNode": "n_lib_menutypes_menuflags",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_lib_menutypes_lib_menutypes_menuitem",
+      "fromNode": "n_lib_menutypes",
+      "toNode": "n_lib_menutypes_menuitem",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_lib_quest_lib_quest_applyaction",
+      "fromNode": "n_lib_quest",
+      "toNode": "n_lib_quest_applyaction",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_lib_quest_lib_quest_awardresult",
+      "fromNode": "n_lib_quest",
+      "toNode": "n_lib_quest_awardresult",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_lib_quest_lib_quest_badgeid",
+      "fromNode": "n_lib_quest",
+      "toNode": "n_lib_quest_badgeid",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_lib_quest_lib_quest_badges",
+      "fromNode": "n_lib_quest",
+      "toNode": "n_lib_quest_badges",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_lib_quest_lib_quest_empty",
+      "fromNode": "n_lib_quest",
+      "toNode": "n_lib_quest_empty",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_lib_quest_lib_quest_grantbadges",
+      "fromNode": "n_lib_quest",
+      "toNode": "n_lib_quest_grantbadges",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_lib_quest_lib_quest_hasbadge",
+      "fromNode": "n_lib_quest",
+      "toNode": "n_lib_quest_hasbadge",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_lib_quest_lib_quest_levelfromxp",
+      "fromNode": "n_lib_quest",
+      "toNode": "n_lib_quest_levelfromxp",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_lib_quest_lib_quest_levelinfo",
+      "fromNode": "n_lib_quest",
+      "toNode": "n_lib_quest_levelinfo",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_lib_quest_lib_quest_levels",
+      "fromNode": "n_lib_quest",
+      "toNode": "n_lib_quest_levels",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_lib_quest_lib_quest_loadquest",
+      "fromNode": "n_lib_quest",
+      "toNode": "n_lib_quest_loadquest",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_lib_quest_lib_quest_questaction",
+      "fromNode": "n_lib_quest",
+      "toNode": "n_lib_quest_questaction",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_lib_quest_lib_quest_queststate",
+      "fromNode": "n_lib_quest",
+      "toNode": "n_lib_quest_queststate",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_lib_quest_lib_quest_savequest",
+      "fromNode": "n_lib_quest",
+      "toNode": "n_lib_quest_savequest",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_lib_quest_lib_quest_xp",
+      "fromNode": "n_lib_quest",
+      "toNode": "n_lib_quest_xp",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_lib_quest_levelfromxp_lib_quest_applyaction",
+      "fromNode": "n_lib_quest_levelfromxp",
+      "toNode": "n_lib_quest_applyaction",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_lib_quest_levelfromxp_lib_quest_grantbadges",
+      "fromNode": "n_lib_quest_levelfromxp",
+      "toNode": "n_lib_quest_grantbadges",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_lib_quest_grantbadges_lib_quest_applyaction",
+      "fromNode": "n_lib_quest_grantbadges",
+      "toNode": "n_lib_quest_applyaction",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_next_config_next_config_nextconfig",
+      "fromNode": "n_next_config",
+      "toNode": "n_next_config_nextconfig",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_package_dependencies",
+      "fromNode": "n_package",
+      "toNode": "n_package_dependencies",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_package_devdependencies",
+      "fromNode": "n_package",
+      "toNode": "n_package_devdependencies",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_package_name",
+      "fromNode": "n_package",
+      "toNode": "n_package_name",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_package_private",
+      "fromNode": "n_package",
+      "toNode": "n_package_private",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_package_scripts",
+      "fromNode": "n_package",
+      "toNode": "n_package_scripts",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_package_version",
+      "fromNode": "n_package",
+      "toNode": "n_package_version",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_scripts_package_scripts_build",
+      "fromNode": "n_package_scripts",
+      "toNode": "n_package_scripts_build",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_scripts_package_scripts_dev",
+      "fromNode": "n_package_scripts",
+      "toNode": "n_package_scripts_dev",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_scripts_package_scripts_frames",
+      "fromNode": "n_package_scripts",
+      "toNode": "n_package_scripts_frames",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_scripts_package_scripts_lint",
+      "fromNode": "n_package_scripts",
+      "toNode": "n_package_scripts_lint",
+      "label": "contains [EXTRACTED]"
+    }
+  ]
+}

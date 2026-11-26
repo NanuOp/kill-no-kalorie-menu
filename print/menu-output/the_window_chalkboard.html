@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Window — Chalkboard Food Menu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:ital,wght@0,400;0,600;0,700;1,400&family=Barlow+Condensed:wght@600;700&family=Caveat:wght@600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --espresso: #18110c;
+      --ochre: #c9893a;
+      --caramel: #e2ba7c;
+      --chalk: #f6efe2;
+      --muted: rgba(246, 239, 226, 0.7);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      background: #0d0907;
+      color: var(--chalk);
+      font-family: "Barlow", sans-serif;
+      display: flex;
+      justify-content: center;
+      padding: 20px 0;
+    }
+
+    .sheet {
+      width: 210mm;
+      height: 297mm;
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(80% 50% at 100% 0%, rgba(201, 137, 58, 0.16), transparent 45%),
+        linear-gradient(180deg, #22150e 0%, var(--espresso) 40%, #120c09 100%);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+
+    .sheet::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      opacity: 0.18;
+      pointer-events: none;
+      background-image:
+        url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.7' numOctaves='4'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+    }
+
+    .board-spine {
+      position: absolute;
+      left: 10mm;
+      top: 18mm;
+      bottom: 18mm;
+      writing-mode: vertical-rl;
+      transform: rotate(180deg);
+      font-family: "Anton", sans-serif;
+      font-size: 68px;
+      letter-spacing: 0.05em;
+      color: var(--chalk);
+    }
+
+    .board-brand {
+      position: absolute;
+      top: 14mm;
+      right: 14mm;
+      text-align: right;
+    }
+
+    .board-brand strong {
+      display: block;
+      font-family: "Anton", sans-serif;
+      font-size: 32px;
+      letter-spacing: 0.08em;
+      line-height: 0.95;
+    }
+
+    .board-brand span {
+      font-family: "Caveat", cursive;
+      font-size: 16px;
+      color: var(--ochre);
+      margin-top: 4px;
+      display: block;
+    }
+
+    .grid {
+      position: absolute;
+      left: 32mm;
+      right: 14mm;
+      top: 38mm;
+      bottom: 24mm;
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 8mm;
+    }
+
+    .panel {
+      border: 2px solid var(--ochre);
+      background: rgba(18, 12, 9, 0.45);
+      padding: 7mm 7mm 6mm;
+      position: relative;
+    }
+
+    .panel h3 {
+      font-family: "Barlow Condensed", sans-serif;
+      font-weight: 700;
+      letter-spacing: 0.28em;
+      font-size: 18px;
+      color: var(--caramel);
+      text-transform: uppercase;
+      margin-bottom: 5mm;
+      border-bottom: 1px solid rgba(226, 186, 124, 0.3);
+      padding-bottom: 2mm;
+    }
+
+    .panel h3 small {
+      font-family: "Caveat", cursive;
+      font-size: 14px;
+      text-transform: none;
+      letter-spacing: normal;
+      color: var(--ochre);
+      margin-left: 6px;
+    }
+
+    .item { margin-bottom: 5mm; }
+
+    .row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .name {
+      font-weight: 700;
+      font-size: 14px;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+
+    .dots {
+      flex: 1;
+      border-bottom: 1px dotted rgba(246, 239, 226, 0.28);
+      transform: translateY(-3px);
+    }
+
+    .price {
+      font-family: "Barlow Condensed", sans-serif;
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--caramel);
+    }
+
+    .desc {
+      margin-top: 2px;
+      font-size: 11px;
+      line-height: 1.35;
+      color: var(--muted);
+    }
+
+    /* Chalk illustrations */
+    .chalk {
+      position: absolute;
+      pointer-events: none;
+      mix-blend-mode: screen;
+      opacity: 0.9;
+    }
+
+    .chalk-pizza { width: 44mm; right: 12mm; top: 120mm; }
+    .chalk-fries { width: 40mm; left: 88mm; bottom: 32mm; }
+    .chalk-whisk { width: 36mm; left: 34mm; top: 6mm; opacity: 0.75; }
+
+    .mascot {
+      position: absolute;
+      right: 14mm;
+      bottom: 12mm;
+      width: 42mm;
+      height: 42mm;
+      object-fit: contain;
+      mix-blend-mode: screen;
+      opacity: 0.88;
+    }
+
+    .footer {
+      position: absolute;
+      left: 32mm;
+      right: 58mm;
+      bottom: 10mm;
+      display: flex;
+      justify-content: space-between;
+      font-size: 9px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(246, 239, 226, 0.55);
+      border-top: 1px solid rgba(246, 239, 226, 0.2);
+      padding-top: 2mm;
+    }
+
+    @media print {
+      body { background: transparent; padding: 0; }
+      .sheet { box-shadow: none; margin: 0; width: 210mm; height: 297mm; }
+      @page { size: A4; margin: 0; }
+      * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="sheet">
+    <img class="chalk chalk-whisk" src="assets/chalk-whisk-leaf.jpg" alt="" />
+    <img class="chalk chalk-pizza" src="assets/chalk-pizza.jpg" alt="" />
+    <img class="chalk chalk-fries" src="assets/chalk-fries-nachos.jpg" alt="" />
+
+    <p class="board-spine">THE WINDOW</p>
+    <div class="board-brand">
+      <strong>FOOD<br>MENU</strong>
+      <span>Freshly made to order</span>
+    </div>
+
+    <div class="grid">
+      <!-- TOASTIES -->
+      <div class="panel">
+        <h3>Toasties</h3>
+        <div class="item">
+          <div class="row"><span class="name">Chipotle Chicken</span><span class="dots"></span><span class="price">$15.00</span></div>
+          <p class="desc">Chipotle mayo, chicken, roasted capsicums, jalapeno, american cheddar</p>
+        </div>
+        <div class="item">
+          <div class="row"><span class="name">Birria</span><span class="dots"></span><span class="price">$16.00</span></div>
+          <p class="desc">6-hour pulled beef, roasted capsicums, jalapeno, hot sauce. Birria dipping sauce</p>
+        </div>
+        <div class="item">
+          <div class="row"><span class="name">Chicken Ranch &amp; Bacon</span><span class="dots"></span><span class="price">$15.00</span></div>
+          <p class="desc">Herb chicken, ranch dressing, bacon jam, cheddar &amp; parmesan</p>
+        </div>
+        <div class="item">
+          <div class="row"><span class="name">Mediterranean Breaky</span><span class="dots"></span><span class="price">$14.00</span></div>
+          <p class="desc">Grilled halloumi, sun dried tomato, rocket, pesto, fetta &amp; parmesan</p>
+        </div>
+        <div class="item">
+          <div class="row"><span class="name">Ham &amp; Cheese</span><span class="dots"></span><span class="price">$12.00</span></div>
+          <p class="desc">Smoked leg ham, zucchini pickles, mozzarella</p>
+        </div>
+        <div class="item">
+          <div class="row"><span class="name">Kids Ham &amp; Cheese</span><span class="dots"></span><span class="price">$8.00</span></div>
+        </div>
+      </div>
+
+      <!-- SANGAS -->
+      <div class="panel">
+        <h3>Sangas <small>Available 10am – 2pm</small></h3>
+        <div class="item">
+          <div class="row"><span class="name">Ceaser Secret</span><span class="dots"></span><span class="price">$15.00</span></div>
+          <p class="desc">Herb chicken, ranch dressing, bacon jam, oak lettuce, cheddar, shaved parmesan</p>
+        </div>
+        <div class="item">
+          <div class="row"><span class="name">Godfather</span><span class="dots"></span><span class="price">$16.00</span></div>
+          <p class="desc">12 hour braised brisket, caramelised onion, capsicum, jalapenos, rocket, garlic aioli &amp; parmesan</p>
+        </div>
+        <div class="item">
+          <div class="row"><span class="name">Reuben</span><span class="dots"></span><span class="price">$16.00</span></div>
+          <p class="desc">Pastrami zucchini pickles, sauerkraut, mustard, oak lettuce, cheddar &amp; parmesan</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mascot at bottom right -->
+    <img class="mascot" src="assets/cover-mascot.jpg" alt="" />
+
+    <p class="footer">
+      <span>Baked fresh · Served warm · Loved always</span>
+      <span>The Window · Walk-up &amp; Takeaway</span>
+    </p>
+  </div>
+
+</body>
+</html>
